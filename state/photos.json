@@ -87,5 +87,16 @@
   "attribution": "(c) Yinpeng Zhang, some rights reserved (CC BY-NC), uploaded by Yinpeng Zhang",
   "license": "cc-by-nc"
  },
- "nucifraga columbiana": null
+ "nucifraga columbiana": null,
+ "aechmophorus clarkii": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244752349/medium.jpg",
+  "attribution": "(c) Scott Baxter, some rights reserved (CC BY-NC), uploaded by Scott Baxter",
+  "license": "cc-by-nc"
+ },
+ "sula brewsteri": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200627644/medium.jpeg",
+  "attribution": "(c) Ryan Rash, some rights reserved (CC BY-NC), uploaded by Ryan Rash",
+  "license": "cc-by-nc"
+ },
+ "himantopus mexicanus": null
 }
