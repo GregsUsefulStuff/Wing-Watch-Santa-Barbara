@@ -98,5 +98,20 @@
   "attribution": "(c) Ryan Rash, some rights reserved (CC BY-NC), uploaded by Ryan Rash",
   "license": "cc-by-nc"
  },
- "himantopus mexicanus": null
+ "himantopus mexicanus": null,
+ "melospiza georgiana": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174194997/medium.jpg",
+  "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "license": "cc-by-nc"
+ },
+ "calcarius lapponicus": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96675637/medium.jpg",
+  "attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева",
+  "license": "cc-by-nc-nd"
+ },
+ "leiothlypis ruficapilla": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380203094/medium.jpg",
+  "attribution": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
+  "license": "cc-by-nc"
+ }
 }
