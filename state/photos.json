@@ -113,5 +113,15 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380203094/medium.jpg",
   "attribution": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
   "license": "cc-by-nc"
+ },
+ "epopella plicata": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1509885/medium.JPG",
+  "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA), uploaded by Tony Wills",
+  "license": "cc-by-sa"
+ },
+ "venerupis galactites": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77572036/medium.jpg",
+  "attribution": "(c) Warwick Moyse, some rights reserved (CC BY-NC), uploaded by Warwick Moyse",
+  "license": "cc-by-nc"
  }
 }
