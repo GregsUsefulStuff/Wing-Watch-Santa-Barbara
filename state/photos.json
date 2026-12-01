@@ -123,5 +123,11 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77572036/medium.jpg",
   "attribution": "(c) Warwick Moyse, some rights reserved (CC BY-NC), uploaded by Warwick Moyse",
   "license": "cc-by-nc"
+ },
+ "empidonax wrightii": null,
+ "theridion melanurum": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193960103/medium.jpg",
+  "attribution": "(c) Raoul Gerend, some rights reserved (CC BY-NC), uploaded by Raoul Gerend",
+  "license": "cc-by-nc"
  }
 }
