@@ -129,5 +129,16 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193960103/medium.jpg",
   "attribution": "(c) Raoul Gerend, some rights reserved (CC BY-NC), uploaded by Raoul Gerend",
   "license": "cc-by-nc"
+ },
+ "volvarina taeniolata": null,
+ "lepidozona pectinulata": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1329096/medium.jpg",
+  "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+  "license": "cc-by-nc"
+ },
+ "ectopleura marina": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19041/medium.jpg",
+  "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+  "license": "cc-by"
  }
 }
