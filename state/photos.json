@@ -140,5 +140,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19041/medium.jpg",
   "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
   "license": "cc-by"
+ },
+ "hypsoblennius gentilis": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9257222/medium.jpeg",
+  "attribution": "(c) Alex Bairstow, some rights reserved (CC BY-NC), uploaded by Alex Bairstow",
+  "license": "cc-by-nc"
  }
 }
