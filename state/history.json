@@ -45,7 +45,7 @@
  },
  "birds:piranga rubra": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  "birds:piranga flava": {
   "first_flagged": "2026-11-26",
@@ -372,6 +372,14 @@
   "last_seen": "2026-12-04"
  },
  "land:cerodontha dorsalis": {
+  "first_flagged": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ "land:nemocestes horni": {
+  "first_flagged": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ "land:trixoscelis polita": {
   "first_flagged": "2026-12-04",
   "last_seen": "2026-12-04"
  }
