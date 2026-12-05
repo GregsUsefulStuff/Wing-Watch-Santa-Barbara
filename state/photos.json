@@ -160,5 +160,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354671355/medium.jpeg",
   "attribution": "(c) Cindy Pencek, some rights reserved (CC BY-NC), uploaded by Cindy Pencek",
   "license": "cc-by-nc"
+ },
+ "motacilla alba": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39786089/medium.jpg",
+  "attribution": "(c) ZTSurvival, some rights reserved (CC BY-NC), uploaded by ZTSurvival",
+  "license": "cc-by-nc"
  }
 }
