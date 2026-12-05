@@ -145,5 +145,20 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9257222/medium.jpeg",
   "attribution": "(c) Alex Bairstow, some rights reserved (CC BY-NC), uploaded by Alex Bairstow",
   "license": "cc-by-nc"
+ },
+ "larus fuscus": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681433628/medium.jpg",
+  "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+  "license": "cc-by-nc"
+ },
+ "egira hiemalis": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704457/medium.jpg",
+  "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+  "license": "cc-by"
+ },
+ "andrena caliginosa": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354671355/medium.jpeg",
+  "attribution": "(c) Cindy Pencek, some rights reserved (CC BY-NC), uploaded by Cindy Pencek",
+  "license": "cc-by-nc"
  }
 }
