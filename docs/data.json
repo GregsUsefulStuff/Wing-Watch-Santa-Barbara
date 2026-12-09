@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-09T01:21:16+00:00",
+ "generated": "2026-12-09T17:03:01+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -47,6 +47,28 @@
       "license": "cc-by-nc"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 15:08",
+       "place": "Santa Barbara Harbor--general",
+       "lat": 34.4078515,
+       "lng": -119.6898863,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416006364",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 11:30",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416004354",
+       "quality": "unreviewed"
+      },
       {
        "source": "inat",
        "date": "2026-12-08",
@@ -133,28 +155,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S415610311",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 14:43",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415969816",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 14:43",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415969816",
-       "quality": "unreviewed"
       }
      ],
      "code": "ancmur",
@@ -533,6 +533,51 @@
       }
      ],
      "latest": "2026-11-26",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Piranga rubra",
+     "common": "Summer Tanager",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21089917/medium.jpg",
+      "attribution": "(c) Josh van der Meulen, some rights reserved (CC BY-NC-ND), uploaded by Josh van der Meulen",
+      "license": "cc-by-nc-nd"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 07:45",
+       "place": "Hale Park",
+       "lat": 34.4344262,
+       "lng": -119.6573704,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416112810",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-04",
+       "time": "2026-12-04 07:18",
+       "place": "Hale Park",
+       "lat": 34.4344262,
+       "lng": -119.6573704,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414964238",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "sumtan",
+     "latest": "2026-12-09",
      "first_flagged": "2026-11-26"
     },
     {
@@ -973,6 +1018,17 @@
       {
        "source": "ebird",
        "date": "2026-12-05",
+       "time": "2026-12-05 10:09",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416027115",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
        "time": "2026-12-05 08:45",
        "place": "Bella Vista OSP",
        "lat": 34.438363,
@@ -1012,17 +1068,6 @@
        "lng": -119.8450041,
        "count": 2,
        "url": "https://ebird.org/checklist/S413181665",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-25",
-       "time": "2026-11-25 12:00",
-       "place": "Coal Oil Point Natural Reserve--Devereux Lagoon",
-       "lat": 34.4136013,
-       "lng": -119.8756027,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S413117414",
        "quality": "confirmed"
       }
      ],
@@ -1418,40 +1463,6 @@
      "code": "lbbgul",
      "latest": "2026-12-04",
      "first_flagged": "2026-12-05"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Piranga rubra",
-     "common": "Summer Tanager",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21089917/medium.jpg",
-      "attribution": "(c) Josh van der Meulen, some rights reserved (CC BY-NC-ND), uploaded by Josh van der Meulen",
-      "license": "cc-by-nc-nd"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 07:18",
-       "place": "Hale Park",
-       "lat": 34.4344262,
-       "lng": -119.6573704,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414964238",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "sumtan",
-     "latest": "2026-12-04",
-     "first_flagged": "2026-11-26"
     },
     {
      "taxon_id": null,
@@ -2228,7 +2239,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 116,
+   "recent_species_total": 117,
    "items": [
     {
      "taxon_id": 56772,
@@ -2625,7 +2636,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 95,
+   "recent_species_total": 96,
    "items": [
     {
      "taxon_id": 155279,
