@@ -171,5 +171,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29388209/medium.jpg",
   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
   "license": "cc-by-nc"
+ },
+ "tyrannus verticalis": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123007/medium.jpg",
+  "attribution": "(c) Bill Bouton, some rights reserved (CC BY-SA)",
+  "license": "cc-by-sa"
  }
 }
