@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-14T19:43:56+00:00",
+ "generated": "2026-12-15T23:30:21+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 133,
+   "recent_species_total": 137,
    "items": [
     {
      "taxon_id": 4561,
@@ -224,139 +224,6 @@
      "first_flagged": "2026-12-05"
     },
     {
-     "taxon_id": 4531,
-     "sci": "Brachyramphus marmoratus",
-     "common": "Marbled Murrelet",
-     "flags": [
-      "rare",
-      "notable"
-     ],
-     "baseline_count": 2,
-     "recent_count": 2,
-     "sources": [
-      "inat",
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772113649/medium.jpg",
-      "attribution": "(c) Garrett Craig, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-12-06",
-       "place": "CA, US",
-       "lat": 34.4124913356,
-       "lng": -119.8833428231,
-       "url": "https://www.inaturalist.org/observations/419017620",
-       "quality": "needs_id",
-       "obscured": false
-      },
-      {
-       "source": "inat",
-       "date": "2026-12-04",
-       "place": "Sands Beach, Santa Barbara County, CA",
-       "lat": 34.4082416667,
-       "lng": -119.8800972222,
-       "url": "https://www.inaturalist.org/observations/418664310",
-       "quality": "research",
-       "obscured": false
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 10:13",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414809902",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 10:13",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414809902",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 10:13",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414809902",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 10:13",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414809902",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 10:13",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414805918",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 10:13",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414805918",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 10:13",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414805918",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 10:13",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414805918",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "marmur",
-     "latest": "2026-12-06",
-     "first_flagged": "2026-11-26"
-    },
-    {
      "taxon_id": 144220,
      "sci": "Melanitta americana",
      "common": "Black Scoter",
@@ -450,7 +317,7 @@
        "lat": 34.4076516,
        "lng": -119.845165,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416792870",
+       "url": "https://ebird.org/checklist/S416792868",
        "quality": "confirmed"
       },
       {
@@ -461,7 +328,7 @@
        "lat": 34.4076516,
        "lng": -119.845165,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416792870",
+       "url": "https://ebird.org/checklist/S416792868",
        "quality": "confirmed"
       },
       {
@@ -472,7 +339,7 @@
        "lat": 34.4076516,
        "lng": -119.845165,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416792870",
+       "url": "https://ebird.org/checklist/S416792868",
        "quality": "confirmed"
       },
       {
@@ -483,45 +350,13 @@
        "lat": 34.4076516,
        "lng": -119.845165,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416792870",
+       "url": "https://ebird.org/checklist/S416792868",
        "quality": "confirmed"
       }
      ],
      "code": "blksco2",
      "latest": "2026-12-13",
      "first_flagged": "2026-12-10"
-    },
-    {
-     "taxon_id": 3017,
-     "sci": "Columba livia",
-     "common": "Rock Pigeon",
-     "flags": [
-      "rare"
-     ],
-     "baseline_count": 1,
-     "recent_count": 1,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774386473/medium.jpg",
-      "attribution": "(c) aerxeyh, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-12-06",
-       "place": "Santa Barbara, CA, USA",
-       "lat": 34.4058079848,
-       "lng": -119.6918170437,
-       "url": "https://www.inaturalist.org/observations/420123148",
-       "quality": "research",
-       "obscured": false
-      }
-     ],
-     "latest": "2026-12-06",
-     "first_flagged": "2026-11-29"
     },
     {
      "taxon_id": 7603,
@@ -588,22 +423,613 @@
      "first_flagged": "2026-12-14"
     },
     {
-     "taxon_id": 199839,
-     "sci": "Haemorhous cassinii",
-     "common": "Cassin's Finch",
+     "taxon_id": null,
+     "sci": "Thalasseus elegans",
+     "common": "Elegant Tern",
      "flags": [
-      "rare",
       "notable"
      ],
-     "baseline_count": 2,
-     "recent_count": 1,
+     "baseline_count": null,
+     "recent_count": 0,
      "sources": [
-      "inat",
       "ebird"
      ],
      "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772560730/medium.jpg",
-      "attribution": "(c) noahgaines, some rights reserved (CC BY-NC)",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184077990/medium.jpg",
+      "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 12:21",
+       "place": "Carpinteria Creek and beaches area",
+       "lat": 34.3904938,
+       "lng": -119.5144474,
+       "count": 10,
+       "url": "https://ebird.org/checklist/S417386427",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 10:16",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417042492",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "eleter1",
+     "latest": "2026-12-15",
+     "first_flagged": "2026-12-14"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Loxia curvirostra",
+     "common": "Red Crossbill",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 11:02",
+       "place": "UC Santa Barbara (parent hotspot)",
+       "lat": 34.4123322,
+       "lng": -119.8473099,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417372216",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 10:54",
+       "place": "Lake Los Carneros Park",
+       "lat": 34.44322,
+       "lng": -119.84975,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S417370797",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 14:23",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 15,
+       "url": "https://ebird.org/checklist/S417031857",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 14:23",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 15,
+       "url": "https://ebird.org/checklist/S417038945",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 10:04",
+       "place": "Cabrillo Business Park (restricted access)",
+       "lat": 34.4277264,
+       "lng": -119.8606253,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416714143",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 10:04",
+       "place": "Cabrillo Business Park (restricted access)",
+       "lat": 34.4277264,
+       "lng": -119.8606253,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416714143",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 10:04",
+       "place": "Cabrillo Business Park (restricted access)",
+       "lat": 34.4277264,
+       "lng": -119.8606253,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416714143",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 09:51",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416494043",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-10",
+       "time": "2026-12-10 14:35",
+       "place": "UC Santa Barbara (parent hotspot)",
+       "lat": 34.4123322,
+       "lng": -119.8473099,
+       "count": 5,
+       "url": "https://ebird.org/checklist/S416342510",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-10",
+       "time": "2026-12-10 13:16",
+       "place": "UCSB--Henry T. Yang Dr. x Los Carneros Rd.--SW",
+       "lat": 34.42124,
+       "lng": -119.86055,
+       "count": 8,
+       "url": "https://ebird.org/checklist/S416328541",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "redcro",
+     "latest": "2026-12-15",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Piranga flava",
+     "common": "Hepatic Tanager",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396726768/medium.jpg",
+      "attribution": "(c) Manequinho Correia, some rights reserved (CC BY-NC), uploaded by Manequinho Correia",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 09:15",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417357750",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 09:15",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417365441",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 12:21",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416519472",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-04",
+       "time": "2026-12-04 14:22",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415042741",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-04",
+       "time": "2026-12-04 07:45",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414990423",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 08:54",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414858628",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 08:54",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414858628",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 08:54",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414858628",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 08:54",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414858628",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 08:54",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414860222",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "heptan",
+     "latest": "2026-12-15",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Leiothlypis ruficapilla",
+     "common": "Nashville Warbler",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380203094/medium.jpg",
+      "attribution": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 11:32",
+       "place": "Business Park at Mentor Dr. (restricted access)",
+       "lat": 34.4340729,
+       "lng": -119.8124367,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417184893",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-10",
+       "time": "2026-12-10 07:59",
+       "place": "Mission Creek Carrillo to 101",
+       "lat": 34.415422,
+       "lng": -119.701528,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416303852",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 09:47",
+       "place": "Business Park at Mentor Dr. (restricted access)",
+       "lat": 34.4340729,
+       "lng": -119.8124367,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414602413",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "naswar",
+     "latest": "2026-12-14",
+     "first_flagged": "2026-11-29"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Aythya marila",
+     "common": "Greater Scaup",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96033692/medium.jpg",
+      "attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева",
+      "license": "cc-by-nc-nd"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 08:15",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": null,
+       "url": "https://ebird.org/checklist/S417189626",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-10",
+       "time": "2026-12-10 14:56",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416495358",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 14:25",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416177764",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 14:25",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416177764",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 08:08",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S416145500",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "gresca",
+     "latest": "2026-12-14",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Tyrannus melancholicus",
+     "common": "Tropical Kingbird",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254986834/medium.jpg",
+      "attribution": "(c) Steven Mlodinow, some rights reserved (CC BY-NC), uploaded by Steven Mlodinow",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 08:15",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": null,
+       "url": "https://ebird.org/checklist/S417189626",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 10:46",
+       "place": "Lake Los Carneros Park",
+       "lat": 34.44322,
+       "lng": -119.84975,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417034203",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 10:34",
+       "place": "Lake Los Carneros Park",
+       "lat": 34.44322,
+       "lng": -119.84975,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416766569",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 16:02",
+       "place": "Loon Point",
+       "lat": 34.413289,
+       "lng": -119.580646,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416542939",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 08:08",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416145500",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-07",
+       "time": "2026-12-07 10:54",
+       "place": "Lake Los Carneros Park",
+       "lat": 34.44322,
+       "lng": -119.84975,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415807725",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-06",
+       "time": "2026-12-06 15:46",
+       "place": "Noah's House near LLC",
+       "lat": 34.442405,
+       "lng": -119.8426241,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415609054",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-06",
+       "time": "2026-12-06 12:24",
+       "place": "UCSB--Storke Field",
+       "lat": 34.4189315,
+       "lng": -119.8569974,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415569040",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "trokin",
+     "latest": "2026-12-14",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Zenaida asiatica",
+     "common": "White-winged Dove",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 15:40",
+       "place": "Carpinteria Cemetery",
+       "lat": 34.4117886,
+       "lng": -119.539597,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417041258",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 15:40",
+       "place": "Carpinteria Cemetery",
+       "lat": 34.4117886,
+       "lng": -119.539597,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417041403",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "whwdov",
+     "latest": "2026-12-13",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Haemorhous cassinii",
+     "common": "Cassin's Finch",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225768/medium.jpg",
+      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
       "license": "cc-by-nc"
      },
      "sightings": [
@@ -719,176 +1145,6 @@
       }
      ],
      "code": "casfin",
-     "latest": "2026-12-13",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Zenaida asiatica",
-     "common": "White-winged Dove",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 15:40",
-       "place": "Carpinteria Cemetery",
-       "lat": 34.4117886,
-       "lng": -119.539597,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417041403",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 15:40",
-       "place": "Carpinteria Cemetery",
-       "lat": 34.4117886,
-       "lng": -119.539597,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417041258",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "whwdov",
-     "latest": "2026-12-13",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Loxia curvirostra",
-     "common": "Red Crossbill",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 14:23",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 15,
-       "url": "https://ebird.org/checklist/S417038945",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 14:23",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 15,
-       "url": "https://ebird.org/checklist/S417031857",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 10:04",
-       "place": "Cabrillo Business Park (restricted access)",
-       "lat": 34.4277264,
-       "lng": -119.8606253,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416714143",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 10:04",
-       "place": "Cabrillo Business Park (restricted access)",
-       "lat": 34.4277264,
-       "lng": -119.8606253,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416714143",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 10:04",
-       "place": "Cabrillo Business Park (restricted access)",
-       "lat": 34.4277264,
-       "lng": -119.8606253,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416714143",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 09:51",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416494043",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 14:35",
-       "place": "UC Santa Barbara (parent hotspot)",
-       "lat": 34.4123322,
-       "lng": -119.8473099,
-       "count": 5,
-       "url": "https://ebird.org/checklist/S416342510",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 13:16",
-       "place": "UCSB--Henry T. Yang Dr. x Los Carneros Rd.--SW",
-       "lat": 34.42124,
-       "lng": -119.86055,
-       "count": 8,
-       "url": "https://ebird.org/checklist/S416328541",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 08:34",
-       "place": "Cabrillo Business Park (restricted access)",
-       "lat": 34.4277264,
-       "lng": -119.8606253,
-       "count": 6,
-       "url": "https://ebird.org/checklist/S416289150",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 07:11",
-       "place": "El Carro Park",
-       "lat": 34.405742,
-       "lng": -119.5110179,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S416282995",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "redcro",
      "latest": "2026-12-13",
      "first_flagged": "2026-11-26"
     },
@@ -1027,106 +1283,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Tyrannus melancholicus",
-     "common": "Tropical Kingbird",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254986834/medium.jpg",
-      "attribution": "(c) Steven Mlodinow, some rights reserved (CC BY-NC), uploaded by Steven Mlodinow",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 10:46",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417034203",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 10:34",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416766569",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 16:02",
-       "place": "Loon Point",
-       "lat": 34.413289,
-       "lng": -119.580646,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416542939",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 08:08",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416145500",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 10:54",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415807725",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 15:46",
-       "place": "Noah's House near LLC",
-       "lat": 34.442405,
-       "lng": -119.8426241,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415609054",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 12:24",
-       "place": "UCSB--Storke Field",
-       "lat": 34.4189315,
-       "lng": -119.8569974,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415569040",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "trokin",
-     "latest": "2026-12-13",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
      "sci": "Botaurus lentiginosus",
      "common": "American Bittern",
      "flags": [
@@ -1159,28 +1315,6 @@
        "lng": -119.84975,
        "count": 1,
        "url": "https://ebird.org/checklist/S414797167",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-01",
-       "time": "2026-12-01 16:19",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414472377",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-01",
-       "time": "2026-12-01 15:02",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414474745",
        "quality": "confirmed"
       }
      ],
@@ -1479,251 +1613,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Piranga flava",
-     "common": "Hepatic Tanager",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396726768/medium.jpg",
-      "attribution": "(c) Manequinho Correia, some rights reserved (CC BY-NC), uploaded by Manequinho Correia",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 12:21",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416519472",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 14:22",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415042741",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 07:45",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414990423",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 08:54",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414860222",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 08:54",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414860222",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 08:54",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414860222",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 08:54",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414860222",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 08:54",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414858628",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 08:54",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414858628",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 08:54",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414858628",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "heptan",
-     "latest": "2026-12-11",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Aythya marila",
-     "common": "Greater Scaup",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96033692/medium.jpg",
-      "attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева",
-      "license": "cc-by-nc-nd"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 14:56",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416495358",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 14:25",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416177764",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 14:25",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416177764",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 08:08",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S416145500",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "gresca",
-     "latest": "2026-12-10",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Leiothlypis ruficapilla",
-     "common": "Nashville Warbler",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380203094/medium.jpg",
-      "attribution": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 07:59",
-       "place": "Mission Creek Carrillo to 101",
-       "lat": 34.415422,
-       "lng": -119.701528,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416303852",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 09:47",
-       "place": "Business Park at Mentor Dr. (restricted access)",
-       "lat": 34.4340729,
-       "lng": -119.8124367,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414602413",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "naswar",
-     "latest": "2026-12-10",
-     "first_flagged": "2026-11-29"
-    },
-    {
-     "taxon_id": null,
      "sci": "Piranga rubra",
      "common": "Summer Tanager",
      "flags": [
@@ -1766,40 +1655,6 @@
      "code": "sumtan",
      "latest": "2026-12-09",
      "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Thalasseus elegans",
-     "common": "Elegant Tern",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184077990/medium.jpg",
-      "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 10:16",
-       "place": "UCSB--East beach (formerly Goleta Bay West beach)",
-       "lat": 34.4101847,
-       "lng": -119.8419678,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417042492",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "eleter1",
-     "latest": "2026-12-08",
-     "first_flagged": "2026-12-14"
     },
     {
      "taxon_id": null,
@@ -1861,7 +1716,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415585512",
+       "url": "https://ebird.org/checklist/S415551850",
        "quality": "confirmed"
       },
       {
@@ -1872,7 +1727,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415585512",
+       "url": "https://ebird.org/checklist/S415551850",
        "quality": "confirmed"
       },
       {
@@ -1883,7 +1738,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415585512",
+       "url": "https://ebird.org/checklist/S415551850",
        "quality": "confirmed"
       },
       {
@@ -1894,7 +1749,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415585512",
+       "url": "https://ebird.org/checklist/S415551850",
        "quality": "confirmed"
       },
       {
@@ -1905,7 +1760,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415585512",
+       "url": "https://ebird.org/checklist/S415551850",
        "quality": "confirmed"
       },
       {
@@ -1916,7 +1771,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415585512",
+       "url": "https://ebird.org/checklist/S415551850",
        "quality": "confirmed"
       },
       {
@@ -1927,7 +1782,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415568750",
+       "url": "https://ebird.org/checklist/S415568550",
        "quality": "confirmed"
       },
       {
@@ -1938,7 +1793,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415568750",
+       "url": "https://ebird.org/checklist/S415568550",
        "quality": "confirmed"
       },
       {
@@ -1949,7 +1804,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415568750",
+       "url": "https://ebird.org/checklist/S415568550",
        "quality": "confirmed"
       },
       {
@@ -1960,7 +1815,7 @@
        "lat": 34.563182,
        "lng": -119.92061,
        "count": 2,
-       "url": "https://ebird.org/checklist/S415568750",
+       "url": "https://ebird.org/checklist/S415568550",
        "quality": "confirmed"
       }
      ],
@@ -2090,6 +1945,117 @@
      "code": "lbbgul",
      "latest": "2026-12-04",
      "first_flagged": "2026-12-05"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Brachyramphus marmoratus",
+     "common": "Marbled Murrelet",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22437887/medium.jpg",
+      "attribution": "(c) connordunlap, some rights reserved (CC BY-NC), uploaded by connordunlap",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 10:13",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414805918",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 10:13",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414805918",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 10:13",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414805918",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 10:13",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414805918",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 10:13",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414809902",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 10:13",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414809902",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 10:13",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414809902",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 10:13",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414809902",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "marmur",
+     "latest": "2026-12-03",
+     "first_flagged": "2026-11-26"
     }
    ]
   },
@@ -2104,8 +2070,88 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 70,
+   "recent_species_total": 89,
    "items": [
+    {
+     "taxon_id": 102081,
+     "sci": "Halichoeres semicinctus",
+     "common": "Rock Wrasse",
+     "flags": [
+      "rare"
+     ],
+     "baseline_count": 2,
+     "recent_count": 3,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774867087/medium.jpg",
+      "attribution": "(c) James Chapman, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-14",
+       "place": "Santa Barbara County, CA, USA",
+       "lat": 34.4051195119,
+       "lng": -119.8398727929,
+       "url": "https://www.inaturalist.org/observations/420359088",
+       "quality": "research",
+       "obscured": false
+      },
+      {
+       "source": "inat",
+       "date": "2026-12-14",
+       "place": "Santa Barbara County, CA, USA",
+       "lat": 34.4051195119,
+       "lng": -119.8398727929,
+       "url": "https://www.inaturalist.org/observations/420359211",
+       "quality": "needs_id",
+       "obscured": false
+      },
+      {
+       "source": "inat",
+       "date": "2026-12-14",
+       "place": "Santa Barbara County, CA, USA",
+       "lat": 34.4051195119,
+       "lng": -119.8398727929,
+       "url": "https://www.inaturalist.org/observations/420359205",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "latest": "2026-12-14",
+     "first_flagged": "2026-12-15"
+    },
+    {
+     "taxon_id": 50117,
+     "sci": "Jorunna pardus",
+     "common": "Leopard Dorid",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-14",
+       "place": "Santa Barbara County, US-CA, US",
+       "lat": 34.4259855719,
+       "lng": -120.0170698446,
+       "url": "https://www.inaturalist.org/observations/420237568",
+       "quality": "research",
+       "obscured": true
+      }
+     ],
+     "latest": "2026-12-14",
+     "first_flagged": "2026-12-15"
+    },
     {
      "taxon_id": 55534,
      "sci": "Chaetodon humeralis",
@@ -2171,6 +2217,38 @@
      "first_flagged": "2026-12-07"
     },
     {
+     "taxon_id": 94840,
+     "sci": "Atractoscion nobilis",
+     "common": "White Seabass",
+     "flags": [
+      "off_season"
+     ],
+     "baseline_count": 11,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774867009/medium.jpg",
+      "attribution": "(c) James Chapman, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-14",
+       "place": "Santa Barbara County, CA, USA",
+       "lat": 34.4065196149,
+       "lng": -119.8740467818,
+       "url": "https://www.inaturalist.org/observations/420359065",
+       "quality": "research",
+       "obscured": false
+      }
+     ],
+     "latest": "2026-12-14",
+     "first_flagged": "2026-12-15"
+    },
+    {
      "taxon_id": 492708,
      "sci": "Turritella cooperi",
      "common": "Cooper's Turret",
@@ -2209,50 +2287,8 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 85,
+   "recent_species_total": 87,
    "items": [
-    {
-     "taxon_id": 155279,
-     "sci": "Zygiella x-notata",
-     "common": "Silver-sided Sector Spider",
-     "flags": [
-      "new"
-     ],
-     "baseline_count": 0,
-     "recent_count": 2,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771440126/medium.jpg",
-      "attribution": "(c) Gregory Hahn, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-12-04",
-       "place": "Santa Barbara, CA, US",
-       "lat": 34.4058716667,
-       "lng": -119.689125,
-       "url": "https://www.inaturalist.org/observations/418686266",
-       "quality": "needs_id",
-       "obscured": false
-      },
-      {
-       "source": "inat",
-       "date": "2026-11-30",
-       "place": "Santa Barbara, CA 93103, USA",
-       "lat": 34.4105834,
-       "lng": -119.6854629997,
-       "url": "https://www.inaturalist.org/observations/417912782",
-       "quality": "research",
-       "obscured": false
-      }
-     ],
-     "latest": "2026-12-04",
-     "first_flagged": "2026-12-01"
-    },
     {
      "taxon_id": 774266,
      "sci": "Trixoscelis polita",
@@ -2492,6 +2528,39 @@
      "first_flagged": "2026-12-14"
     },
     {
+     "taxon_id": 155279,
+     "sci": "Zygiella x-notata",
+     "common": "Silver-sided Sector Spider",
+     "flags": [
+      "rare"
+     ],
+     "baseline_count": 1,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771440126/medium.jpg",
+      "attribution": "(c) Gregory Hahn, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-04",
+       "place": "Santa Barbara, CA, US",
+       "lat": 34.4058716667,
+       "lng": -119.689125,
+       "url": "https://www.inaturalist.org/observations/418686266",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-04",
+     "first_flagged": "2026-12-01"
+    },
+    {
      "taxon_id": 232555,
      "sci": "Theridion melanurum",
      "common": "Common House Combfoot",
@@ -2623,38 +2692,6 @@
      "first_flagged": "2026-12-04"
     },
     {
-     "taxon_id": 329845,
-     "sci": "Drosophila immigrans",
-     "common": "Immigrant fruit fly",
-     "flags": [
-      "rare"
-     ],
-     "baseline_count": 2,
-     "recent_count": 1,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770341888/medium.jpg",
-      "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-11-30",
-       "place": "Carpinteria, CA, USA",
-       "lat": 34.3990496024,
-       "lng": -119.5156592743,
-       "url": "https://www.inaturalist.org/observations/418141605",
-       "quality": "research",
-       "obscured": false
-      }
-     ],
-     "latest": "2026-11-30",
-     "first_flagged": "2026-12-02"
-    },
-    {
      "taxon_id": 344662,
      "sci": "Hydriomena albifasciata",
      "common": "Hydriomena albifasciata",
@@ -2686,6 +2723,38 @@
      "unconfirmed": true,
      "latest": "2026-12-11",
      "first_flagged": "2026-12-13"
+    },
+    {
+     "taxon_id": 356073,
+     "sci": "Nyctoporis carinata",
+     "common": "Armored night-walker",
+     "flags": [
+      "off_season"
+     ],
+     "baseline_count": 7,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773932263/medium.jpg",
+      "attribution": "(c) Skye Dameron, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-12",
+       "place": "Puesta Del Sol, Santa Barbara, CA, US",
+       "lat": 34.4405216667,
+       "lng": -119.7159416667,
+       "url": "https://www.inaturalist.org/observations/419902636",
+       "quality": "research",
+       "obscured": false
+      }
+     ],
+     "latest": "2026-12-12",
+     "first_flagged": "2026-12-15"
     },
     {
      "taxon_id": 418046,

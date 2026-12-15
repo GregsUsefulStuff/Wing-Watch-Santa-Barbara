@@ -186,5 +186,11 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390443967/medium.jpg",
   "attribution": "(c) Andrew Thomas, some rights reserved (CC BY-NC), uploaded by Andrew Thomas",
   "license": "cc-by-nc"
- }
+ },
+ "brachyramphus marmoratus": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22437887/medium.jpg",
+  "attribution": "(c) connordunlap, some rights reserved (CC BY-NC), uploaded by connordunlap",
+  "license": "cc-by-nc"
+ },
+ "jorunna pardus": null
 }
