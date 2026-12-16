@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-16T14:38:38+00:00",
+ "generated": "2026-12-16T22:42:23+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -252,17 +252,17 @@
        "lng": -119.843801,
        "count": 1,
        "url": "https://ebird.org/checklist/S417025354",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 16:03",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
+       "date": "2026-12-13",
+       "time": "2026-12-13 12:01",
+       "place": "University of California, Santa Barbara, Goleta US-CA 34.40814, -119.84380",
+       "lat": 34.408144,
+       "lng": -119.843801,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416792867",
+       "url": "https://ebird.org/checklist/S417025354",
        "quality": "confirmed"
       },
       {
@@ -317,7 +317,7 @@
        "lat": 34.4076516,
        "lng": -119.845165,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416792868",
+       "url": "https://ebird.org/checklist/S416792867",
        "quality": "confirmed"
       },
       {
@@ -424,6 +424,162 @@
     },
     {
      "taxon_id": null,
+     "sci": "Aythya marila",
+     "common": "Greater Scaup",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96033692/medium.jpg",
+      "attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева",
+      "license": "cc-by-nc-nd"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 10:08",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417538920",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 08:15",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": null,
+       "url": "https://ebird.org/checklist/S417189626",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-10",
+       "time": "2026-12-10 14:56",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416495358",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 14:25",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416177764",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 14:25",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416177764",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 08:08",
+       "place": "UCSB--Campus Lagoon",
+       "lat": 34.4076516,
+       "lng": -119.845165,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S416145500",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "gresca",
+     "latest": "2026-12-16",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Gavia arctica",
+     "common": "Arctic Loon",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437543805/medium.jpg",
+      "attribution": "(c) Aleksandr Tolchkov, some rights reserved (CC BY-NC), uploaded by Aleksandr Tolchkov",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:30",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417544341",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:30",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417544341",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:30",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417544341",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:30",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417544341",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "arcloo",
+     "latest": "2026-12-16",
+     "first_flagged": "2026-12-16"
+    },
+    {
+     "taxon_id": null,
      "sci": "Thalasseus elegans",
      "common": "Elegant Tern",
      "flags": [
@@ -490,7 +646,7 @@
        "lng": -119.8473099,
        "count": 4,
        "url": "https://ebird.org/checklist/S417372216",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -501,7 +657,7 @@
        "lng": -119.84975,
        "count": 2,
        "url": "https://ebird.org/checklist/S417370797",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -512,7 +668,7 @@
        "lng": -119.600994,
        "count": 15,
        "url": "https://ebird.org/checklist/S417031857",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -523,7 +679,7 @@
        "lng": -119.600994,
        "count": 15,
        "url": "https://ebird.org/checklist/S417038945",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -645,7 +801,7 @@
        "lng": -119.8836064,
        "count": 10,
        "url": "https://ebird.org/checklist/S417007083",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -889,7 +1045,7 @@
        "lng": -119.8792197,
        "count": 1,
        "url": "https://ebird.org/checklist/S417428917",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -900,7 +1056,7 @@
        "lng": -119.845165,
        "count": null,
        "url": "https://ebird.org/checklist/S417189626",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1011,7 +1167,7 @@
        "lng": -119.8124367,
        "count": 1,
        "url": "https://ebird.org/checklist/S417184893",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1023,100 +1179,11 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S416303852",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 09:47",
-       "place": "Business Park at Mentor Dr. (restricted access)",
-       "lat": 34.4340729,
-       "lng": -119.8124367,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414602413",
-       "quality": "confirmed"
       }
      ],
      "code": "naswar",
      "latest": "2026-12-14",
      "first_flagged": "2026-11-29"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Aythya marila",
-     "common": "Greater Scaup",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96033692/medium.jpg",
-      "attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева",
-      "license": "cc-by-nc-nd"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-14",
-       "time": "2026-12-14 08:15",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": null,
-       "url": "https://ebird.org/checklist/S417189626",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 14:56",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416495358",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 14:25",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416177764",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 14:25",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416177764",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 08:08",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S416145500",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "gresca",
-     "latest": "2026-12-14",
-     "first_flagged": "2026-11-26"
     },
     {
      "taxon_id": null,
@@ -1186,7 +1253,7 @@
        "lng": -119.8836064,
        "count": 1,
        "url": "https://ebird.org/checklist/S417007083",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1197,7 +1264,7 @@
        "lng": -119.7147721,
        "count": 1,
        "url": "https://ebird.org/checklist/S416495359",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1316,17 +1383,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S417034203",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 13:25",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414797167",
-       "quality": "confirmed"
       }
      ],
      "code": "amebit",
@@ -1360,7 +1416,7 @@
        "lng": -119.507686,
        "count": 3,
        "url": "https://ebird.org/checklist/S416979797",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1393,7 +1449,7 @@
        "lng": -119.8909131,
        "count": 5,
        "url": "https://ebird.org/checklist/S416519472",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -2298,7 +2354,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 86,
+   "recent_species_total": 91,
    "items": [
     {
      "taxon_id": 774266,
@@ -2325,7 +2381,7 @@
        "lat": 34.4406751317,
        "lng": -119.7171616182,
        "url": "https://www.inaturalist.org/observations/420443959",
-       "quality": "needs_id",
+       "quality": "research",
        "obscured": false
       },
       {
@@ -2387,7 +2443,7 @@
        "lat": 34.4068172451,
        "lng": -119.5177379863,
        "url": "https://www.inaturalist.org/observations/418363046",
-       "quality": "needs_id",
+       "quality": "research",
        "obscured": false
       }
      ],
@@ -2820,6 +2876,39 @@
      "first_flagged": "2026-12-15"
     },
     {
+     "taxon_id": 397760,
+     "sci": "Tachinaephagus zealandicus",
+     "common": "Tachinaephagus zealandicus",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775195208/medium.jpg",
+      "attribution": "(c) Bennett Grappone, some rights reserved (CC BY)",
+      "license": "cc-by"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-16",
+       "place": "Santa Barbara, CA, USA",
+       "lat": 34.4408374407,
+       "lng": -119.7177590802,
+       "url": "https://www.inaturalist.org/observations/420528095",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-16",
+     "first_flagged": "2026-12-16"
+    },
+    {
      "taxon_id": 418046,
      "sci": "Hydrellia griseola",
      "common": "Smaller Rice Leafminer",
@@ -2850,6 +2939,39 @@
      ],
      "latest": "2026-12-05",
      "first_flagged": "2026-12-07"
+    },
+    {
+     "taxon_id": 426054,
+     "sci": "Cnemotettix bifasciatus",
+     "common": "Cnemotettix bifasciatus",
+     "flags": [
+      "rare"
+     ],
+     "baseline_count": 1,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4402644/medium.jpg",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY), uploaded by Ken-ichi Ueda",
+      "license": "cc-by"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-16",
+       "place": "Santa Barbara, CA, US",
+       "lat": 34.458395,
+       "lng": -119.7659133333,
+       "url": "https://www.inaturalist.org/observations/420502949",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-16",
+     "first_flagged": "2026-12-16"
     },
     {
      "taxon_id": 458326,
@@ -2883,6 +3005,39 @@
      "unconfirmed": true,
      "latest": "2026-12-04",
      "first_flagged": "2026-12-05"
+    },
+    {
+     "taxon_id": 554059,
+     "sci": "Scobicia suturalis",
+     "common": "Scobicia suturalis",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775199296/medium.jpg",
+      "attribution": "(c) Bennett Grappone, some rights reserved (CC BY)",
+      "license": "cc-by"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-16",
+       "place": "Santa Barbara, CA, USA",
+       "lat": 34.4408841702,
+       "lng": -119.7177084535,
+       "url": "https://www.inaturalist.org/observations/420530070",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-16",
+     "first_flagged": "2026-12-16"
     },
     {
      "taxon_id": 573414,

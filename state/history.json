@@ -530,5 +530,21 @@
  "land:nyctoporis carinata": {
   "first_flagged": "2026-12-15",
   "last_seen": "2026-12-16"
+ },
+ "birds:gavia arctica": {
+  "first_flagged": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ "land:tachinaephagus zealandicus": {
+  "first_flagged": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ "land:cnemotettix bifasciatus": {
+  "first_flagged": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ "land:scobicia suturalis": {
+  "first_flagged": "2026-12-16",
+  "last_seen": "2026-12-16"
  }
 }
