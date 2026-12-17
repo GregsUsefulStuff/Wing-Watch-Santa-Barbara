@@ -550,5 +550,21 @@
  "sea-life:ambigolimax valentianus": {
   "first_flagged": "2026-12-17",
   "last_seen": "2026-12-17"
+ },
+ "birds:spizella passerina": {
+  "first_flagged": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ "land:spilogale gracilis": {
+  "first_flagged": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ "land:calliphora vicina": {
+  "first_flagged": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ "land:stigmella heteromelis": {
+  "first_flagged": "2026-12-17",
+  "last_seen": "2026-12-17"
  }
 }
