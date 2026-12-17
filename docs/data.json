@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-16T22:42:23+00:00",
+ "generated": "2026-12-17T10:10:25+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 136,
+   "recent_species_total": 133,
    "items": [
     {
      "taxon_id": 4561,
@@ -424,6 +424,369 @@
     },
     {
      "taxon_id": null,
+     "sci": "Leiothlypis peregrina",
+     "common": "Tennessee Warbler",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7756/medium.jpg",
+      "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-SA)",
+      "license": "cc-by-sa"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:25",
+       "place": "Carpinteria Station Parking (34.3964,-119.5226)",
+       "lat": 34.396441,
+       "lng": -119.522582,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417587370",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 15:39",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416556227",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 15:39",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416556227",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 15:39",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416556227",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "tenwar",
+     "latest": "2026-12-16",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Zosterops simplex",
+     "common": "Swinhoe's White-eye",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20010236/medium.jpg",
+      "attribution": "(c) Bronze Cheung Kwok Yee, some rights reserved (CC BY-NC), uploaded by Bronze Cheung Kwok Yee",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:25",
+       "place": "Carpinteria Station Parking (34.3964,-119.5226)",
+       "lat": 34.396441,
+       "lng": -119.522582,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417587370",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 08:37",
+       "place": "Shemara Street bottlebrush trees, Carpinteria",
+       "lat": 34.402685,
+       "lng": -119.507686,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416979797",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 07:33",
+       "place": "Franklin Park (Santa Barbara Co.)",
+       "lat": 34.4061484,
+       "lng": -119.5180804,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416979798",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 07:33",
+       "place": "Franklin Park (Santa Barbara Co.)",
+       "lat": 34.4061484,
+       "lng": -119.5180804,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416979798",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 12:21",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 5,
+       "url": "https://ebird.org/checklist/S416519472",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-06",
+       "time": "2026-12-06 08:42",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415735871",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-06",
+       "time": "2026-12-06 08:42",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415742638",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 10:09",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416027115",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 08:45",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415257347",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "swiwhe1",
+     "latest": "2026-12-16",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Gavia arctica",
+     "common": "Arctic Loon",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437543805/medium.jpg",
+      "attribution": "(c) Aleksandr Tolchkov, some rights reserved (CC BY-NC), uploaded by Aleksandr Tolchkov",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:04",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417580295",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:04",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417580295",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:04",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417580295",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 14:29",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417577380",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 14:29",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417577380",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 14:29",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417577381",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 14:29",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417577381",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:30",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417544341",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:30",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417544341",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:30",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417544341",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "arcloo",
+     "latest": "2026-12-16",
+     "first_flagged": "2026-12-16"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Botaurus lentiginosus",
+     "common": "American Bittern",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 12:32",
+       "place": "Lake Los Carneros Park",
+       "lat": 34.44322,
+       "lng": -119.84975,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417569503",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 10:46",
+       "place": "Lake Los Carneros Park",
+       "lat": 34.44322,
+       "lng": -119.84975,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417034203",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "amebit",
+     "latest": "2026-12-16",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
      "sci": "Aythya marila",
      "common": "Greater Scaup",
      "flags": [
@@ -510,73 +873,6 @@
      "code": "gresca",
      "latest": "2026-12-16",
      "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Gavia arctica",
-     "common": "Arctic Loon",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437543805/medium.jpg",
-      "attribution": "(c) Aleksandr Tolchkov, some rights reserved (CC BY-NC), uploaded by Aleksandr Tolchkov",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:30",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417544341",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:30",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417544341",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:30",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417544341",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:30",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417544341",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "arcloo",
-     "latest": "2026-12-16",
-     "first_flagged": "2026-12-16"
     },
     {
      "taxon_id": null,
@@ -1361,147 +1657,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Botaurus lentiginosus",
-     "common": "American Bittern",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 10:46",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417034203",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "amebit",
-     "latest": "2026-12-13",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Zosterops simplex",
-     "common": "Swinhoe's White-eye",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20010236/medium.jpg",
-      "attribution": "(c) Bronze Cheung Kwok Yee, some rights reserved (CC BY-NC), uploaded by Bronze Cheung Kwok Yee",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 08:37",
-       "place": "Shemara Street bottlebrush trees, Carpinteria",
-       "lat": 34.402685,
-       "lng": -119.507686,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416979797",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 07:33",
-       "place": "Franklin Park (Santa Barbara Co.)",
-       "lat": 34.4061484,
-       "lng": -119.5180804,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416979798",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 07:33",
-       "place": "Franklin Park (Santa Barbara Co.)",
-       "lat": 34.4061484,
-       "lng": -119.5180804,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416979798",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 12:21",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 5,
-       "url": "https://ebird.org/checklist/S416519472",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 08:42",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415735871",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 08:42",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415742638",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 10:09",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416027115",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 08:45",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415257347",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "swiwhe1",
-     "latest": "2026-12-13",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
      "sci": "Tyrannus verticalis",
      "common": "Western Kingbird",
      "flags": [
@@ -1621,62 +1776,6 @@
      "code": "weskin",
      "latest": "2026-12-12",
      "first_flagged": "2026-12-13"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Leiothlypis peregrina",
-     "common": "Tennessee Warbler",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7756/medium.jpg",
-      "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-SA)",
-      "license": "cc-by-sa"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 15:39",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416556227",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 15:39",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416556227",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 15:39",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416556227",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "tenwar",
-     "latest": "2026-12-11",
-     "first_flagged": "2026-11-26"
     },
     {
      "taxon_id": null,
@@ -2137,7 +2236,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 85,
+   "recent_species_total": 86,
    "items": [
     {
      "taxon_id": 102081,
@@ -2147,16 +2246,46 @@
       "rare"
      ],
      "baseline_count": 2,
-     "recent_count": 3,
+     "recent_count": 6,
      "sources": [
       "inat"
      ],
      "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774867087/medium.jpg",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775218464/medium.jpg",
       "attribution": "(c) James Chapman, some rights reserved (CC BY-NC)",
       "license": "cc-by-nc"
      },
      "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-16",
+       "place": "Montecito, CA, USA",
+       "lat": 34.4151928804,
+       "lng": -119.641768777,
+       "url": "https://www.inaturalist.org/observations/420539207",
+       "quality": "needs_id",
+       "obscured": false
+      },
+      {
+       "source": "inat",
+       "date": "2026-12-16",
+       "place": "Montecito, CA, USA",
+       "lat": 34.4151928804,
+       "lng": -119.641768777,
+       "url": "https://www.inaturalist.org/observations/420539206",
+       "quality": "needs_id",
+       "obscured": false
+      },
+      {
+       "source": "inat",
+       "date": "2026-12-16",
+       "place": "Montecito, CA, USA",
+       "lat": 34.4151928804,
+       "lng": -119.641768777,
+       "url": "https://www.inaturalist.org/observations/420539204",
+       "quality": "needs_id",
+       "obscured": false
+      },
       {
        "source": "inat",
        "date": "2026-12-14",
@@ -2188,7 +2317,7 @@
        "obscured": false
       }
      ],
-     "latest": "2026-12-14",
+     "latest": "2026-12-16",
      "first_flagged": "2026-12-15"
     },
     {
@@ -2316,6 +2445,39 @@
      "first_flagged": "2026-12-15"
     },
     {
+     "taxon_id": 448331,
+     "sci": "Ambigolimax valentianus",
+     "common": "Striped Greenhouse Slug",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775294171/medium.jpg",
+      "attribution": "(c) Amira, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-11",
+       "place": "Goleta, CA, US",
+       "lat": 34.4387962842,
+       "lng": -119.8768458472,
+       "url": "https://www.inaturalist.org/observations/420572995",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-11",
+     "first_flagged": "2026-12-17"
+    },
+    {
      "taxon_id": 492708,
      "sci": "Turritella cooperi",
      "common": "Cooper's Turret",
@@ -2354,7 +2516,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 91,
+   "recent_species_total": 87,
    "items": [
     {
      "taxon_id": 774266,
@@ -2409,48 +2571,6 @@
      "first_flagged": "2026-12-04"
     },
     {
-     "taxon_id": 1284023,
-     "sci": "Scaptomyza terminalis",
-     "common": "Scaptomyza terminalis",
-     "flags": [
-      "new"
-     ],
-     "baseline_count": 0,
-     "recent_count": 2,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774577177/medium.jpg",
-      "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-12-13",
-       "place": "Carpinteria, CA, USA",
-       "lat": 34.3983421689,
-       "lng": -119.5154742019,
-       "url": "https://www.inaturalist.org/observations/420239927",
-       "quality": "research",
-       "obscured": false
-      },
-      {
-       "source": "inat",
-       "date": "2026-12-02",
-       "place": "Carpinteria, CA, USA",
-       "lat": 34.4068172451,
-       "lng": -119.5177379863,
-       "url": "https://www.inaturalist.org/observations/418363046",
-       "quality": "research",
-       "obscured": false
-      }
-     ],
-     "latest": "2026-12-13",
-     "first_flagged": "2026-12-08"
-    },
-    {
      "taxon_id": 41789,
      "sci": "Taxidea taxus",
      "common": "American Badger",
@@ -2481,39 +2601,6 @@
      ],
      "latest": "2026-12-11",
      "first_flagged": "2026-12-12"
-    },
-    {
-     "taxon_id": 55957,
-     "sci": "Scudderia furcata",
-     "common": "Fork-tailed Bush Katydid",
-     "flags": [
-      "new"
-     ],
-     "baseline_count": 0,
-     "recent_count": 1,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770679992/medium.jpg",
-      "attribution": "(c) Big Year, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-12-02",
-       "place": "Santa Barbara County, US-CA, US",
-       "lat": 34.4373655991,
-       "lng": -119.9019559487,
-       "url": "https://www.inaturalist.org/observations/418309306",
-       "quality": "needs_id",
-       "obscured": true
-      }
-     ],
-     "unconfirmed": true,
-     "latest": "2026-12-02",
-     "first_flagged": "2026-12-03"
     },
     {
      "taxon_id": 69511,
@@ -2779,38 +2866,6 @@
      "first_flagged": "2026-12-05"
     },
     {
-     "taxon_id": 329759,
-     "sci": "Cerodontha dorsalis",
-     "common": "Grass Sheathminer Fly",
-     "flags": [
-      "rare"
-     ],
-     "baseline_count": 2,
-     "recent_count": 1,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770971926/medium.jpg",
-      "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-12-02",
-       "place": "Carpinteria, CA, USA",
-       "lat": 34.3990496024,
-       "lng": -119.5156592743,
-       "url": "https://www.inaturalist.org/observations/418452779",
-       "quality": "research",
-       "obscured": false
-      }
-     ],
-     "latest": "2026-12-02",
-     "first_flagged": "2026-12-04"
-    },
-    {
      "taxon_id": 344662,
      "sci": "Hydriomena albifasciata",
      "common": "Hydriomena albifasciata",
@@ -3072,38 +3127,6 @@
      "first_flagged": "2026-12-05"
     },
     {
-     "taxon_id": 752202,
-     "sci": "Graminella sonora",
-     "common": "Lesser Lawn Leafhopper",
-     "flags": [
-      "new"
-     ],
-     "baseline_count": 0,
-     "recent_count": 1,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770783002/medium.jpg",
-      "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-12-02",
-       "place": "Carpinteria, CA, USA",
-       "lat": 34.4068172451,
-       "lng": -119.5177379863,
-       "url": "https://www.inaturalist.org/observations/418363044",
-       "quality": "research",
-       "obscured": false
-      }
-     ],
-     "latest": "2026-12-02",
-     "first_flagged": "2026-12-03"
-    },
-    {
      "taxon_id": 1026835,
      "sci": "Pissonotus delicatus",
      "common": "Pissonotus delicatus",
@@ -3135,6 +3158,38 @@
      "unconfirmed": true,
      "latest": "2026-12-05",
      "first_flagged": "2026-12-06"
+    },
+    {
+     "taxon_id": 1284023,
+     "sci": "Scaptomyza terminalis",
+     "common": "Scaptomyza terminalis",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774577177/medium.jpg",
+      "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-13",
+       "place": "Carpinteria, CA, USA",
+       "lat": 34.3983421689,
+       "lng": -119.5154742019,
+       "url": "https://www.inaturalist.org/observations/420239927",
+       "quality": "research",
+       "obscured": false
+      }
+     ],
+     "latest": "2026-12-13",
+     "first_flagged": "2026-12-08"
     },
     {
      "taxon_id": 1399934,
