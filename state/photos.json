@@ -212,5 +212,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235211061/medium.jpeg",
   "attribution": "(c) dianehichwa, some rights reserved (CC BY-NC), uploaded by dianehichwa",
   "license": "cc-by-nc"
+ },
+ "calypte costae": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665376485/medium.jpg",
+  "attribution": "(c) Braxton L., some rights reserved (CC BY-NC), uploaded by Braxton L.",
+  "license": "cc-by-nc"
  }
 }

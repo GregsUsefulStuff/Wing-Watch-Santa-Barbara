@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-18T09:53:40+00:00",
+ "generated": "2026-12-18T19:52:36+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -424,6 +424,280 @@
     },
     {
      "taxon_id": null,
+     "sci": "Leiothlypis peregrina",
+     "common": "Tennessee Warbler",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7756/medium.jpg",
+      "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-SA)",
+      "license": "cc-by-sa"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 09:22",
+       "place": "Amtrak Station",
+       "lat": 34.396674,
+       "lng": -119.522595,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417874626",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 07:07",
+       "place": "Carpinteria Amtrak Station parking lot",
+       "lat": 34.396649,
+       "lng": -119.5228305,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417683242",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 07:07",
+       "place": "Carpinteria Amtrak Station parking lot",
+       "lat": 34.396649,
+       "lng": -119.5228305,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417683242",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 06:38",
+       "place": "Carpinteria Station Parking (34.3964,-119.5226)",
+       "lat": 34.396441,
+       "lng": -119.522582,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417684302",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:25",
+       "place": "Carpinteria Station Parking (34.3964,-119.5226)",
+       "lat": 34.396441,
+       "lng": -119.522582,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417587370",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 15:39",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416556227",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 15:39",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416556227",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 15:39",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416556227",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "tenwar",
+     "latest": "2026-12-18",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Loxia curvirostra",
+     "common": "Red Crossbill",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 09:15",
+       "place": "Summerland Loop Trail, Santa Barbara US-CA 34.42533, -119.60166",
+       "lat": 34.425327,
+       "lng": -119.601661,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417877651",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 08:19",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417679757",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 11:02",
+       "place": "UC Santa Barbara (parent hotspot)",
+       "lat": 34.4123322,
+       "lng": -119.8473099,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417372216",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 10:54",
+       "place": "Lake Los Carneros Park",
+       "lat": 34.44322,
+       "lng": -119.84975,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S417370797",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 14:23",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 15,
+       "url": "https://ebird.org/checklist/S417031857",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-13",
+       "time": "2026-12-13 14:23",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 15,
+       "url": "https://ebird.org/checklist/S417038945",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 10:04",
+       "place": "Cabrillo Business Park (restricted access)",
+       "lat": 34.4277264,
+       "lng": -119.8606253,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416714143",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 10:04",
+       "place": "Cabrillo Business Park (restricted access)",
+       "lat": 34.4277264,
+       "lng": -119.8606253,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416714143",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 10:04",
+       "place": "Cabrillo Business Park (restricted access)",
+       "lat": 34.4277264,
+       "lng": -119.8606253,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416714143",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 09:51",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S416494043",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "redcro",
+     "latest": "2026-12-18",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Calypte costae",
+     "common": "Costa's Hummingbird",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665376485/medium.jpg",
+      "attribution": "(c) Braxton L., some rights reserved (CC BY-NC), uploaded by Braxton L.",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 07:14",
+       "place": "Mission Creek Carrillo to 101",
+       "lat": 34.415422,
+       "lng": -119.701528,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417859818",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "coshum",
+     "latest": "2026-12-18",
+     "first_flagged": "2026-12-18"
+    },
+    {
+     "taxon_id": null,
      "sci": "Haemorhous cassinii",
      "common": "Cassin's Finch",
      "flags": [
@@ -715,7 +989,7 @@
        "lng": -119.8756027,
        "count": 4,
        "url": "https://ebird.org/checklist/S417705537",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -990,135 +1264,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Loxia curvirostra",
-     "common": "Red Crossbill",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 08:19",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S417679757",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-15",
-       "time": "2026-12-15 11:02",
-       "place": "UC Santa Barbara (parent hotspot)",
-       "lat": 34.4123322,
-       "lng": -119.8473099,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S417372216",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-15",
-       "time": "2026-12-15 10:54",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S417370797",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 14:23",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 15,
-       "url": "https://ebird.org/checklist/S417031857",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 14:23",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 15,
-       "url": "https://ebird.org/checklist/S417038945",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 10:04",
-       "place": "Cabrillo Business Park (restricted access)",
-       "lat": 34.4277264,
-       "lng": -119.8606253,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416714143",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 10:04",
-       "place": "Cabrillo Business Park (restricted access)",
-       "lat": 34.4277264,
-       "lng": -119.8606253,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416714143",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 10:04",
-       "place": "Cabrillo Business Park (restricted access)",
-       "lat": 34.4277264,
-       "lng": -119.8606253,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416714143",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 09:51",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 3,
-       "url": "https://ebird.org/checklist/S416494043",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 14:35",
-       "place": "UC Santa Barbara (parent hotspot)",
-       "lat": 34.4123322,
-       "lng": -119.8473099,
-       "count": 5,
-       "url": "https://ebird.org/checklist/S416342510",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "redcro",
-     "latest": "2026-12-17",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
      "sci": "Gavia arctica",
      "common": "Arctic Loon",
      "flags": [
@@ -1249,106 +1394,6 @@
      "code": "arcloo",
      "latest": "2026-12-17",
      "first_flagged": "2026-12-16"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Leiothlypis peregrina",
-     "common": "Tennessee Warbler",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7756/medium.jpg",
-      "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-SA)",
-      "license": "cc-by-sa"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:07",
-       "place": "Carpinteria Amtrak Station parking lot",
-       "lat": 34.396649,
-       "lng": -119.5228305,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417683242",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:07",
-       "place": "Carpinteria Amtrak Station parking lot",
-       "lat": 34.396649,
-       "lng": -119.5228305,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417683242",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 06:38",
-       "place": "Carpinteria Station Parking (34.3964,-119.5226)",
-       "lat": 34.396441,
-       "lng": -119.522582,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417684302",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 16:25",
-       "place": "Carpinteria Station Parking (34.3964,-119.5226)",
-       "lat": 34.396441,
-       "lng": -119.522582,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417587370",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 15:39",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416556227",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 15:39",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416556227",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 15:39",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416556227",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "tenwar",
-     "latest": "2026-12-17",
-     "first_flagged": "2026-11-26"
     },
     {
      "taxon_id": null,
@@ -1653,28 +1698,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S416519472",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 14:22",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415042741",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 07:45",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414990423",
-       "quality": "confirmed"
       }
      ],
      "code": "heptan",
@@ -1872,17 +1895,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S416112810",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 07:18",
-       "place": "Hale Park",
-       "lat": 34.4344262,
-       "lng": -119.6573704,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414964238",
-       "quality": "confirmed"
       }
      ],
      "code": "sumtan",
@@ -2065,84 +2077,6 @@
      ],
      "code": "whiwag",
      "latest": "2026-12-05",
-     "first_flagged": "2026-12-05"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Larus fuscus",
-     "common": "Lesser Black-backed Gull",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681433628/medium.jpg",
-      "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 12:00",
-       "place": "Carpinteria Creek Estuary",
-       "lat": 34.3907409,
-       "lng": -119.5198238,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415117538",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 12:00",
-       "place": "Carpinteria Creek Estuary",
-       "lat": 34.3907409,
-       "lng": -119.5198238,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415117538",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 12:00",
-       "place": "Carpinteria Creek Estuary",
-       "lat": 34.3907409,
-       "lng": -119.5198238,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415117538",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 12:00",
-       "place": "Carpinteria Creek Estuary",
-       "lat": 34.3907409,
-       "lng": -119.5198238,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415117538",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 12:00",
-       "place": "Carpinteria Creek Estuary",
-       "lat": 34.3907409,
-       "lng": -119.5198238,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415117538",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "lbbgul",
-     "latest": "2026-12-04",
      "first_flagged": "2026-12-05"
     }
    ]
@@ -2438,7 +2372,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 90,
+   "recent_species_total": 92,
    "items": [
     {
      "taxon_id": 356073,
@@ -3177,6 +3111,38 @@
      ],
      "latest": "2026-12-04",
      "first_flagged": "2026-12-05"
+    },
+    {
+     "taxon_id": 905970,
+     "sci": "Calliphora latifrons",
+     "common": "Calliphora latifrons",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775421838/medium.jpg",
+      "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-16",
+       "place": "Carpinteria, CA, USA",
+       "lat": 34.3990496024,
+       "lng": -119.5156592743,
+       "url": "https://www.inaturalist.org/observations/420640771",
+       "quality": "research",
+       "obscured": false
+      }
+     ],
+     "latest": "2026-12-16",
+     "first_flagged": "2026-12-18"
     },
     {
      "taxon_id": 1026835,
