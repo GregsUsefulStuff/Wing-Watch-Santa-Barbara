@@ -590,5 +590,9 @@
  "birds:ardea ibis": {
   "first_flagged": "2026-12-19",
   "last_seen": "2026-12-19"
+ },
+ "birds:icterus bullockii": {
+  "first_flagged": "2026-12-19",
+  "last_seen": "2026-12-19"
  }
 }
