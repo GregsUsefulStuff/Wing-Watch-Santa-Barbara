@@ -217,5 +217,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665376485/medium.jpg",
   "attribution": "(c) Braxton L., some rights reserved (CC BY-NC), uploaded by Braxton L.",
   "license": "cc-by-nc"
+ },
+ "ardea ibis": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278764160/medium.jpg",
+  "attribution": "(c) Алексей Сизов, some rights reserved (CC BY-NC), uploaded by Алексей Сизов",
+  "license": "cc-by-nc"
  }
 }
