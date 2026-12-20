@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-20T09:35:58+00:00",
+ "generated": "2026-12-20T19:25:19+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -195,6 +195,17 @@
       },
       {
        "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 09:16",
+       "place": "Loon Pt.",
+       "lat": 34.4145041,
+       "lng": -119.58233,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418132254",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
        "date": "2026-12-08",
        "time": "2026-12-08 15:08",
        "place": "Santa Barbara Harbor--general",
@@ -267,17 +278,6 @@
        "lng": -119.6882558,
        "count": 1,
        "url": "https://ebird.org/checklist/S415796405",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 07:20",
-       "place": "Santa Barbara Harbor--general",
-       "lat": 34.4078515,
-       "lng": -119.6898863,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415731270",
        "quality": "confirmed"
       },
       {
@@ -419,7 +419,7 @@
        "lng": -119.5353699,
        "count": 1,
        "url": "https://ebird.org/checklist/S418237199",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -430,7 +430,7 @@
        "lng": -119.5353699,
        "count": 1,
        "url": "https://ebird.org/checklist/S418237199",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "lesyel",
@@ -458,13 +458,13 @@
       {
        "source": "ebird",
        "date": "2026-12-19",
-       "time": "2026-12-19 14:34",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
+       "time": "2026-12-19 15:39",
+       "place": "Carpinteria--Catlin Circle (stakeout Grace’s Warbler, winter 2025-26, 2026-27)",
+       "lat": 34.40615,
+       "lng": -119.527204,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418208359",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418364864",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -475,7 +475,7 @@
        "lng": -119.525857,
        "count": 1,
        "url": "https://ebird.org/checklist/S418208359",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -486,7 +486,7 @@
        "lng": -119.525857,
        "count": 1,
        "url": "https://ebird.org/checklist/S418208359",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -497,7 +497,7 @@
        "lng": -119.525857,
        "count": 1,
        "url": "https://ebird.org/checklist/S418208359",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -508,7 +508,18 @@
        "lng": -119.525857,
        "count": 1,
        "url": "https://ebird.org/checklist/S418208359",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 14:34",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418208359",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -519,7 +530,40 @@
        "lng": -119.525857,
        "count": 1,
        "url": "https://ebird.org/checklist/S418207083",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 14:20",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418207083",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 14:20",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418207083",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 14:20",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418207083",
+       "quality": "confirmed"
       }
      ],
      "code": "grawar",
@@ -558,13 +602,13 @@
       {
        "source": "ebird",
        "date": "2026-12-19",
-       "time": "2026-12-19 09:10",
-       "place": "Tee Time Golf Practice Center, Carpinteria US-CA (34.3898,-119.5046)",
-       "lat": 34.389797,
-       "lng": -119.504645,
+       "time": "2026-12-19 11:10",
+       "place": "Tee Time driving range tams and ag fields",
+       "lat": 34.386634,
+       "lng": -119.503036,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418104795",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418363856",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -575,7 +619,7 @@
        "lng": -119.504645,
        "count": 1,
        "url": "https://ebird.org/checklist/S418104795",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -586,7 +630,7 @@
        "lng": -119.504645,
        "count": 1,
        "url": "https://ebird.org/checklist/S418104795",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -597,7 +641,18 @@
        "lng": -119.504645,
        "count": 1,
        "url": "https://ebird.org/checklist/S418104795",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 09:10",
+       "place": "Tee Time Golf Practice Center, Carpinteria US-CA (34.3898,-119.5046)",
+       "lat": 34.389797,
+       "lng": -119.504645,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418104795",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -608,7 +663,7 @@
        "lng": -119.504645,
        "count": 1,
        "url": "https://ebird.org/checklist/S418226376",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -619,7 +674,7 @@
        "lng": -119.504645,
        "count": 1,
        "url": "https://ebird.org/checklist/S418226376",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -630,7 +685,7 @@
        "lng": -119.504645,
        "count": 1,
        "url": "https://ebird.org/checklist/S418226376",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -641,18 +696,7 @@
        "lng": -119.504645,
        "count": 1,
        "url": "https://ebird.org/checklist/S418226376",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:52",
-       "place": "Carpinteria--Johannie's Flowers",
-       "lat": 34.3870793,
-       "lng": -119.5044923,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418181473",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "categr1",
@@ -686,18 +730,7 @@
        "lng": -119.515607,
        "count": 1,
        "url": "https://ebird.org/checklist/S418184313",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 10:19",
-       "place": "Carpinteria Sanitary District",
-       "lat": 34.393497,
-       "lng": -119.517264,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418226358",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -708,7 +741,18 @@
        "lng": -119.517264,
        "count": 2,
        "url": "https://ebird.org/checklist/S418128861",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 10:19",
+       "place": "Carpinteria Sanitary District",
+       "lat": 34.393497,
+       "lng": -119.517264,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418226358",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -719,18 +763,7 @@
        "lng": -119.8756027,
        "count": 1,
        "url": "https://ebird.org/checklist/S418175825",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 08:49",
-       "place": "UCSB--campus",
-       "lat": 34.4148759,
-       "lng": -119.8450041,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418227441",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -741,7 +774,18 @@
        "lng": -119.8450041,
        "count": 1,
        "url": "https://ebird.org/checklist/S418225269",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 08:49",
+       "place": "UCSB--campus",
+       "lat": 34.4148759,
+       "lng": -119.8450041,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418227441",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -752,18 +796,7 @@
        "lng": -119.5180804,
        "count": 1,
        "url": "https://ebird.org/checklist/S418139919",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:18",
-       "place": "Franklin Park (Santa Barbara Co.)",
-       "lat": 34.4061484,
-       "lng": -119.5180804,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418179028",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -774,7 +807,18 @@
        "lng": -119.5180804,
        "count": 1,
        "url": "https://ebird.org/checklist/S418145450",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:18",
+       "place": "Franklin Park (Santa Barbara Co.)",
+       "lat": 34.4061484,
+       "lng": -119.5180804,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418179028",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -852,8 +896,8 @@
        "lat": 34.395577,
        "lng": -119.507798,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418232944",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418188501",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -864,7 +908,29 @@
        "lng": -119.507798,
        "count": 1,
        "url": "https://ebird.org/checklist/S418188501",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 13:05",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418232944",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 13:05",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418232944",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -908,7 +974,7 @@
        "lng": -119.522595,
        "count": 1,
        "url": "https://ebird.org/checklist/S417874626",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -930,28 +996,6 @@
        "lng": -119.507798,
        "count": 1,
        "url": "https://ebird.org/checklist/S417958775",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:07",
-       "place": "Carpinteria Amtrak Station parking lot",
-       "lat": 34.396649,
-       "lng": -119.5228305,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417683242",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:07",
-       "place": "Carpinteria Amtrak Station parking lot",
-       "lat": 34.396649,
-       "lng": -119.5228305,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417683242",
        "quality": "confirmed"
       }
      ],
@@ -986,18 +1030,7 @@
        "lng": -119.522623,
        "count": 1,
        "url": "https://ebird.org/checklist/S418169809",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 11:07",
-       "place": "Amtrak Parking Lot",
-       "lat": 34.3967522,
-       "lng": -119.5228245,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418234219",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1008,7 +1041,18 @@
        "lng": -119.5228245,
        "count": 1,
        "url": "https://ebird.org/checklist/S418144105",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 11:07",
+       "place": "Amtrak Parking Lot",
+       "lat": 34.3967522,
+       "lng": -119.5228245,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418234219",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1104,7 +1148,7 @@
        "lng": -119.563117,
        "count": 2,
        "url": "https://ebird.org/checklist/S418170336",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1115,7 +1159,7 @@
        "lng": -119.563117,
        "count": 2,
        "url": "https://ebird.org/checklist/S418170336",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1126,29 +1170,7 @@
        "lng": -119.563117,
        "count": 2,
        "url": "https://ebird.org/checklist/S418170336",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:24",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 12,
-       "url": "https://ebird.org/checklist/S418239097",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:24",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 12,
-       "url": "https://ebird.org/checklist/S418091055",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1159,7 +1181,29 @@
        "lng": -119.600994,
        "count": 12,
        "url": "https://ebird.org/checklist/S418088314",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:24",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 12,
+       "url": "https://ebird.org/checklist/S418091055",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:24",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 12,
+       "url": "https://ebird.org/checklist/S418239097",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1237,105 +1281,6 @@
        "lng": -119.92061,
        "count": 1,
        "url": "https://ebird.org/checklist/S418237532",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 07:58",
-       "place": "Lake Cachuma--Storke Flat",
-       "lat": 34.563182,
-       "lng": -119.92061,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415551850",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 07:58",
-       "place": "Lake Cachuma--Storke Flat",
-       "lat": 34.563182,
-       "lng": -119.92061,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415551850",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 07:58",
-       "place": "Lake Cachuma--Storke Flat",
-       "lat": 34.563182,
-       "lng": -119.92061,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415551850",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 07:58",
-       "place": "Lake Cachuma--Storke Flat",
-       "lat": 34.563182,
-       "lng": -119.92061,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415551850",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 07:58",
-       "place": "Lake Cachuma--Storke Flat",
-       "lat": 34.563182,
-       "lng": -119.92061,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415551850",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 07:58",
-       "place": "Lake Cachuma--Storke Flat",
-       "lat": 34.563182,
-       "lng": -119.92061,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415551850",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 07:58",
-       "place": "Lake Cachuma--Storke Flat",
-       "lat": 34.563182,
-       "lng": -119.92061,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415568550",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 07:58",
-       "place": "Lake Cachuma--Storke Flat",
-       "lat": 34.563182,
-       "lng": -119.92061,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415568550",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 07:58",
-       "place": "Lake Cachuma--Storke Flat",
-       "lat": 34.563182,
-       "lng": -119.92061,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415568550",
        "quality": "confirmed"
       }
      ],
@@ -1403,7 +1348,7 @@
        "lat": 34.3930006,
        "lng": -119.5140259,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418234123",
+       "url": "https://ebird.org/checklist/S418124713",
        "quality": "unreviewed"
       },
       {
@@ -1414,7 +1359,7 @@
        "lat": 34.3930006,
        "lng": -119.5140259,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418124713",
+       "url": "https://ebird.org/checklist/S418234123",
        "quality": "unreviewed"
       },
       {
@@ -1459,8 +1404,8 @@
        "lat": 34.438363,
        "lng": -119.8836064,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418118753",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418118752",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1470,18 +1415,7 @@
        "lat": 34.438363,
        "lng": -119.8836064,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418118752",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 10:06",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418233631",
+       "url": "https://ebird.org/checklist/S418118753",
        "quality": "confirmed"
       },
       {
@@ -1493,6 +1427,17 @@
        "lng": -119.8836064,
        "count": 1,
        "url": "https://ebird.org/checklist/S417948237",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 10:06",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418233631",
        "quality": "confirmed"
       },
       {
@@ -1592,8 +1537,8 @@
        "lat": 34.438363,
        "lng": -119.8836064,
        "count": 9,
-       "url": "https://ebird.org/checklist/S418118753",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418118752",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1603,19 +1548,8 @@
        "lat": 34.438363,
        "lng": -119.8836064,
        "count": 9,
-       "url": "https://ebird.org/checklist/S418118752",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 11:19",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418233633",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418118753",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1626,17 +1560,17 @@
        "lng": -119.8909131,
        "count": 1,
        "url": "https://ebird.org/checklist/S417941238",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-18",
-       "time": "2026-12-18 10:06",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 9,
-       "url": "https://ebird.org/checklist/S418233631",
+       "time": "2026-12-18 11:19",
+       "place": "Evergreen Open Space",
+       "lat": 34.4379162,
+       "lng": -119.8909131,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418233633",
        "quality": "confirmed"
       },
       {
@@ -1648,6 +1582,17 @@
        "lng": -119.8836064,
        "count": 9,
        "url": "https://ebird.org/checklist/S417948237",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 10:06",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 9,
+       "url": "https://ebird.org/checklist/S418233631",
        "quality": "confirmed"
       },
       {
@@ -1721,19 +1666,8 @@
        "lat": 34.402921,
        "lng": -119.465202,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418226391",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:59",
-       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
-       "lat": 34.402921,
-       "lng": -119.465202,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418226391",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418101014",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1744,7 +1678,7 @@
        "lng": -119.465202,
        "count": 1,
        "url": "https://ebird.org/checklist/S418101014",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1754,13 +1688,58 @@
        "lat": 34.402921,
        "lng": -119.465202,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418101014",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418226391",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:59",
+       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
+       "lat": 34.402921,
+       "lng": -119.465202,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418226391",
+       "quality": "confirmed"
       }
      ],
      "code": "bulori",
      "latest": "2026-12-19",
      "first_flagged": "2026-12-19"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Pelecanus occidentalis",
+     "common": "Brown Pelican (California)",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74013719/medium.jpg",
+      "attribution": "(c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:11",
+       "place": "Rincon Beach (VEN Co.)",
+       "lat": 34.3748581,
+       "lng": -119.4745197,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S418140019",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "brnpel3",
+     "latest": "2026-12-19",
+     "first_flagged": "2026-12-20"
     },
     {
      "taxon_id": null,
@@ -2514,36 +2493,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Selasphorus rufus",
-     "common": "Rufous Hummingbird",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 11:26",
-       "place": "UCSB North Campus Open Space (formerly Ocean Meadows Golf Course)",
-       "lat": 34.4198459,
-       "lng": -119.8792197,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418257143",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "rufhum",
-     "latest": "2026-12-11",
-     "first_flagged": "2026-12-20"
-    },
-    {
-     "taxon_id": null,
      "sci": "Piranga rubra",
      "common": "Summer Tanager",
      "flags": [
@@ -2869,7 +2818,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 81,
+   "recent_species_total": 82,
    "items": [
     {
      "taxon_id": 356073,
