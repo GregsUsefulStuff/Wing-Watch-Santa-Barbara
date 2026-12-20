@@ -223,5 +223,21 @@
   "attribution": "(c) Алексей Сизов, some rights reserved (CC BY-NC), uploaded by Алексей Сизов",
   "license": "cc-by-nc"
  },
- "icterus bullockii": null
+ "icterus bullockii": null,
+ "setophaga graciae": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230153/medium.jpg",
+  "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "license": "cc-by-nc"
+ },
+ "mergus merganser": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073271/medium.jpg",
+  "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
+  "license": "cc-by-nc"
+ },
+ "melanitta deglandi": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185020454/medium.jpg",
+  "attribution": "(c) Steven McGrath, some rights reserved (CC BY-NC), uploaded by Steven McGrath",
+  "license": "cc-by-nc"
+ },
+ "selasphorus rufus": null
 }
