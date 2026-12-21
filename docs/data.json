@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-21T10:55:48+00:00",
+ "generated": "2026-12-21T22:41:08+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 115,
+   "recent_species_total": 116,
    "items": [
     {
      "taxon_id": 144220,
@@ -235,61 +235,6 @@
        "url": "https://www.inaturalist.org/observations/419306105",
        "quality": "research",
        "obscured": false
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 12:00",
-       "place": "Santa Barbara Harbor--general",
-       "lat": 34.4078515,
-       "lng": -119.6898863,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416120233",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 11:55",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415796405",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 11:55",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415796405",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 11:55",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415796405",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 07:20",
-       "place": "Santa Barbara Harbor--general",
-       "lat": 34.4078515,
-       "lng": -119.6898863,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415731270",
-       "quality": "confirmed"
       }
      ],
      "code": "ancmur",
@@ -327,6 +272,139 @@
      ],
      "latest": "2026-12-13",
      "first_flagged": "2026-12-14"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Setophaga graciae",
+     "common": "Grace's Warbler",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230153/medium.jpg",
+      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 08:30",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418731570",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 08:30",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418731570",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 08:30",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418731570",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 08:30",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418720547",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 08:30",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418720547",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 08:30",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418720547",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 15:39",
+       "place": "Carpinteria--Catlin Circle (stakeout Grace’s Warbler, winter 2025-26, 2026-27)",
+       "lat": 34.40615,
+       "lng": -119.527204,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418364864",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 14:34",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418208359",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 14:34",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418208359",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 14:34",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418208359",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "grawar",
+     "latest": "2026-12-21",
+     "first_flagged": "2026-12-20"
     },
     {
      "taxon_id": null,
@@ -488,7 +566,7 @@
        "lng": -119.503055,
        "count": 1,
        "url": "https://ebird.org/checklist/S418507888",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -499,7 +577,7 @@
        "lng": -119.829812,
        "count": 6,
        "url": "https://ebird.org/checklist/S418457103",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -510,7 +588,7 @@
        "lng": -119.5230103,
        "count": 1,
        "url": "https://ebird.org/checklist/S418259122",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -621,7 +699,7 @@
        "lng": -119.8836064,
        "count": 1,
        "url": "https://ebird.org/checklist/S418502795",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -699,28 +777,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S416495359",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 14:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415807376",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 14:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415807376",
-       "quality": "confirmed"
       }
      ],
      "code": "wilsap",
@@ -788,7 +844,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418528991",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -799,7 +855,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418528991",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -810,7 +866,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418528991",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -821,7 +877,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418528991",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -832,7 +888,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418528991",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -843,7 +899,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418528991",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -854,7 +910,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418528991",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -865,7 +921,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418528991",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -876,7 +932,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418528991",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -887,7 +943,7 @@
        "lng": -119.8833291,
        "count": 4,
        "url": "https://ebird.org/checklist/S418534040",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "casfin",
@@ -921,7 +977,7 @@
        "lng": -119.84824,
        "count": 1,
        "url": "https://ebird.org/checklist/S418450225",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1054,7 +1110,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1065,7 +1121,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1076,7 +1132,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1087,7 +1143,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1098,7 +1154,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1109,7 +1165,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1120,7 +1176,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1131,7 +1187,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1142,7 +1198,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1153,7 +1209,7 @@
        "lng": -119.516145,
        "count": 2,
        "url": "https://ebird.org/checklist/S418424875",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "sumtan",
@@ -1204,139 +1260,6 @@
      "code": "lesyel",
      "latest": "2026-12-19",
      "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Setophaga graciae",
-     "common": "Grace's Warbler",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230153/medium.jpg",
-      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 15:39",
-       "place": "Carpinteria--Catlin Circle (stakeout Grace’s Warbler, winter 2025-26, 2026-27)",
-       "lat": 34.40615,
-       "lng": -119.527204,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418364864",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 14:34",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418208359",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 14:34",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418208359",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 14:34",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418208359",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 14:34",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418208359",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 14:34",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418208359",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 14:20",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418207083",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 14:20",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418207083",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 14:20",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418207083",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 14:20",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418207083",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "grawar",
-     "latest": "2026-12-19",
-     "first_flagged": "2026-12-20"
     },
     {
      "taxon_id": null,
@@ -1408,7 +1331,7 @@
        "lat": 34.4148759,
        "lng": -119.8450041,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418225269",
+       "url": "https://ebird.org/checklist/S418227441",
        "quality": "confirmed"
       },
       {
@@ -1419,7 +1342,7 @@
        "lat": 34.4148759,
        "lng": -119.8450041,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418227441",
+       "url": "https://ebird.org/checklist/S418225269",
        "quality": "confirmed"
       },
       {
@@ -1441,7 +1364,7 @@
        "lat": 34.4061484,
        "lng": -119.5180804,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418145450",
+       "url": "https://ebird.org/checklist/S418179028",
        "quality": "confirmed"
       },
       {
@@ -1452,7 +1375,7 @@
        "lat": 34.4061484,
        "lng": -119.5180804,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418179028",
+       "url": "https://ebird.org/checklist/S418654126",
        "quality": "confirmed"
       },
       {
@@ -2189,7 +2112,7 @@
        "lng": -119.83892,
        "count": 1,
        "url": "https://ebird.org/checklist/S417949146",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "nrwswa",
@@ -2607,7 +2530,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 66,
+   "recent_species_total": 68,
    "items": [
     {
      "taxon_id": 102081,
@@ -2874,7 +2797,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 77,
+   "recent_species_total": 78,
    "items": [
     {
      "taxon_id": 356073,
@@ -3112,6 +3035,39 @@
      "unconfirmed": true,
      "latest": "2026-12-12",
      "first_flagged": "2026-12-14"
+    },
+    {
+     "taxon_id": 143037,
+     "sci": "Lineodes integra",
+     "common": "Eggplant Leafroller Moth",
+     "flags": [
+      "off_season"
+     ],
+     "baseline_count": 13,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776302049/medium.jpg",
+      "attribution": "(c) Shane, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-19",
+       "place": "Alta Mesa, Santa Barbara, CA, USA",
+       "lat": 34.4048777778,
+       "lng": -119.7087694444,
+       "url": "https://www.inaturalist.org/observations/421072226",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-19",
+     "first_flagged": "2026-12-21"
     },
     {
      "taxon_id": 153860,
