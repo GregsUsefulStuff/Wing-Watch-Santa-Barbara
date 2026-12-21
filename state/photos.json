@@ -244,5 +244,25 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74013719/medium.jpg",
   "attribution": "(c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey",
   "license": "cc-by-nc"
+ },
+ "clangula hyemalis": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179651221/medium.jpeg",
+  "attribution": "(c) Rails and roadtrips, some rights reserved (CC BY-NC), uploaded by Rails and roadtrips",
+  "license": "cc-by-nc"
+ },
+ "cucumaria salma": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251036331/medium.jpg",
+  "attribution": "(c) uwkwaj, some rights reserved (CC BY-NC), uploaded by uwkwaj",
+  "license": "cc-by-nc"
+ },
+ "aldisa sanguinea": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3920484/medium.jpg",
+  "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+  "license": "cc-by-nc"
+ },
+ "polycera alabe": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4143015/medium.JPG",
+  "attribution": "(c) Gary McDonald, some rights reserved (CC BY-NC), uploaded by Gary McDonald",
+  "license": "cc-by-nc"
  }
 }
