@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-21T22:41:08+00:00",
+ "generated": "2026-12-22T10:32:14+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,8 +25,51 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 116,
+   "recent_species_total": 115,
    "items": [
+    {
+     "taxon_id": 3017,
+     "sci": "Columba livia",
+     "common": "Rock Pigeon",
+     "flags": [
+      "rare"
+     ],
+     "baseline_count": 2,
+     "recent_count": 2,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776744580/medium.jpg",
+      "attribution": "(c) James Chapman, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-21",
+       "place": "Santa Barbara, CA, USA",
+       "lat": 34.4057844992,
+       "lng": -119.6914505813,
+       "url": "https://www.inaturalist.org/observations/421281541",
+       "quality": "needs_id",
+       "obscured": false
+      },
+      {
+       "source": "inat",
+       "date": "2026-12-21",
+       "place": "Santa Barbara, CA, USA",
+       "lat": 34.4057844992,
+       "lng": -119.6914505813,
+       "url": "https://www.inaturalist.org/observations/421281540",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-21",
+     "first_flagged": "2026-11-29"
+    },
     {
      "taxon_id": 144220,
      "sci": "Melanitta americana",
@@ -163,85 +206,6 @@
      "first_flagged": "2026-12-10"
     },
     {
-     "taxon_id": 4561,
-     "sci": "Synthliboramphus antiquus",
-     "common": "Ancient Murrelet",
-     "flags": [
-      "rare",
-      "notable"
-     ],
-     "baseline_count": 2,
-     "recent_count": 1,
-     "sources": [
-      "inat",
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772716148/medium.jpg",
-      "attribution": "(c) James Chapman, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 09:16",
-       "place": "Loon Pt.",
-       "lat": 34.4145041,
-       "lng": -119.58233,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418132254",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 09:16",
-       "place": "Loon Pt.",
-       "lat": 34.4145041,
-       "lng": -119.58233,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418132254",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 15:08",
-       "place": "Santa Barbara Harbor--general",
-       "lat": 34.4078515,
-       "lng": -119.6898863,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416006364",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 11:30",
-       "place": "Santa Barbara Harbor--Breakwater",
-       "lat": 34.4062989,
-       "lng": -119.6882558,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416004354",
-       "quality": "confirmed"
-      },
-      {
-       "source": "inat",
-       "date": "2026-12-08",
-       "place": "Santa Barbara, CA, USA",
-       "lat": 34.4041151616,
-       "lng": -119.6926363779,
-       "url": "https://www.inaturalist.org/observations/419306105",
-       "quality": "research",
-       "obscured": false
-      }
-     ],
-     "code": "ancmur",
-     "latest": "2026-12-19",
-     "first_flagged": "2026-12-04"
-    },
-    {
      "taxon_id": 145304,
      "sci": "Spinus pinus",
      "common": "Pine Siskin",
@@ -299,39 +263,6 @@
        "lat": 34.405929,
        "lng": -119.525857,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418731570",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-21",
-       "time": "2026-12-21 08:30",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418731570",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-21",
-       "time": "2026-12-21 08:30",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418731570",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-21",
-       "time": "2026-12-21 08:30",
-       "place": "Carpinteria Valley Memorial Park",
-       "lat": 34.405929,
-       "lng": -119.525857,
-       "count": 1,
        "url": "https://ebird.org/checklist/S418720547",
        "quality": "confirmed"
       },
@@ -355,6 +286,39 @@
        "lng": -119.525857,
        "count": 1,
        "url": "https://ebird.org/checklist/S418720547",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 08:30",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418731570",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 08:30",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418731570",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 08:30",
+       "place": "Carpinteria Valley Memorial Park",
+       "lat": 34.405929,
+       "lng": -119.525857,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418731570",
        "quality": "confirmed"
       },
       {
@@ -448,6 +412,17 @@
       },
       {
        "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 08:58",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418457103",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
        "date": "2026-12-17",
        "time": "2026-12-17 07:28",
        "place": "Goleta Beach Park (including east end of Goleta Slough)",
@@ -521,17 +496,6 @@
        "lng": -119.829812,
        "count": 1,
        "url": "https://ebird.org/checklist/S417580295",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 16:01",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417658552",
        "quality": "unreviewed"
       }
      ],
@@ -1331,7 +1295,7 @@
        "lat": 34.4148759,
        "lng": -119.8450041,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418227441",
+       "url": "https://ebird.org/checklist/S418225269",
        "quality": "confirmed"
       },
       {
@@ -1342,7 +1306,7 @@
        "lat": 34.4148759,
        "lng": -119.8450041,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418225269",
+       "url": "https://ebird.org/checklist/S418227441",
        "quality": "confirmed"
       },
       {
@@ -1879,6 +1843,69 @@
      "code": "whwsco2",
      "latest": "2026-12-19",
      "first_flagged": "2026-12-20"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Synthliboramphus antiquus",
+     "common": "Ancient Murrelet",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 09:16",
+       "place": "Loon Pt.",
+       "lat": 34.4145041,
+       "lng": -119.58233,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418132254",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 09:16",
+       "place": "Loon Pt.",
+       "lat": 34.4145041,
+       "lng": -119.58233,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418132254",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 15:08",
+       "place": "Santa Barbara Harbor--general",
+       "lat": 34.4078515,
+       "lng": -119.6898863,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416006364",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 11:30",
+       "place": "Santa Barbara Harbor--Breakwater",
+       "lat": 34.4062989,
+       "lng": -119.6882558,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416004354",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "ancmur",
+     "latest": "2026-12-19",
+     "first_flagged": "2026-12-04"
     },
     {
      "taxon_id": null,
@@ -2530,7 +2557,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 68,
+   "recent_species_total": 75,
    "items": [
     {
      "taxon_id": 102081,
@@ -2732,9 +2759,9 @@
      "sci": "Polycera alabe",
      "common": "Ink Stain Dorid",
      "flags": [
-      "new"
+      "rare"
      ],
-     "baseline_count": 0,
+     "baseline_count": 1,
      "recent_count": 1,
      "sources": [
       "inat"
@@ -2790,6 +2817,34 @@
      ],
      "latest": "2026-12-14",
      "first_flagged": "2026-12-15"
+    },
+    {
+     "taxon_id": 469723,
+     "sci": "Felimare californiensis",
+     "common": "California Chromodorid",
+     "flags": [
+      "off_season"
+     ],
+     "baseline_count": 5,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-21",
+       "place": "Santa Barbara Channel, Goleta, CA, US",
+       "lat": 34.408,
+       "lng": -119.876,
+       "url": "https://www.inaturalist.org/observations/421281027",
+       "quality": "research",
+       "obscured": false
+      }
+     ],
+     "latest": "2026-12-21",
+     "first_flagged": "2026-12-22"
     }
    ]
   },
@@ -2797,7 +2852,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 78,
+   "recent_species_total": 76,
    "items": [
     {
      "taxon_id": 356073,
@@ -3061,11 +3116,10 @@
        "lat": 34.4048777778,
        "lng": -119.7087694444,
        "url": "https://www.inaturalist.org/observations/421072226",
-       "quality": "needs_id",
+       "quality": "research",
        "obscured": false
       }
      ],
-     "unconfirmed": true,
      "latest": "2026-12-19",
      "first_flagged": "2026-12-21"
     },
@@ -3133,6 +3187,39 @@
      "unconfirmed": true,
      "latest": "2026-12-11",
      "first_flagged": "2026-12-13"
+    },
+    {
+     "taxon_id": 396652,
+     "sci": "Saissetia oleae",
+     "common": "Black Olive Scale",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776744485/medium.jpg",
+      "attribution": "(c) James Chapman, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-21",
+       "place": "University of California-Santa Barbara, CA, USA",
+       "lat": 34.4090344135,
+       "lng": -119.8760111056,
+       "url": "https://www.inaturalist.org/observations/421281514",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-21",
+     "first_flagged": "2026-12-22"
     },
     {
      "taxon_id": 397760,
@@ -3271,9 +3358,9 @@
      "sci": "Trixoscelis polita",
      "common": "Trixoscelis polita",
      "flags": [
-      "new"
+      "rare"
      ],
-     "baseline_count": 0,
+     "baseline_count": 2,
      "recent_count": 1,
      "sources": [
       "inat"
@@ -3335,9 +3422,9 @@
      "sci": "Scaptomyza terminalis",
      "common": "Scaptomyza terminalis",
      "flags": [
-      "new"
+      "rare"
      ],
-     "baseline_count": 0,
+     "baseline_count": 1,
      "recent_count": 1,
      "sources": [
       "inat"
