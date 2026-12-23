@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-23T10:30:51+00:00",
+ "generated": "2026-12-23T20:48:12+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 113,
+   "recent_species_total": 115,
    "items": [
     {
      "taxon_id": 3017,
@@ -68,6 +68,141 @@
      ],
      "latest": "2026-12-21",
      "first_flagged": "2026-11-29"
+    },
+    {
+     "taxon_id": 4623,
+     "sci": "Gavia arctica",
+     "common": "Arctic Loon",
+     "flags": [
+      "new",
+      "notable"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat",
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437543805/medium.jpg",
+      "attribution": "(c) Aleksandr Tolchkov, some rights reserved (CC BY-NC), uploaded by Aleksandr Tolchkov",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 16:07",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418545594",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 10:37",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418463896",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 08:58",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418457103",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 07:28",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417673450",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 07:20",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417707115",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 07:10",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417755910",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:30",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417671949",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:04",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417580295",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:04",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417580295",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 16:04",
+       "place": "Goleta Beach Park (including east end of Goleta Slough)",
+       "lat": 34.4171771,
+       "lng": -119.829812,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417580295",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "arcloo",
+     "latest": "2026-12-20",
+     "first_flagged": "2026-12-16"
     },
     {
      "taxon_id": 144220,
@@ -238,6 +373,272 @@
     },
     {
      "taxon_id": null,
+     "sci": "Leiothlypis ruficapilla",
+     "common": "Nashville Warbler",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380203094/medium.jpg",
+      "attribution": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419169051",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 12:08",
+       "place": "Carp Amtrak Lot",
+       "lat": 34.396379,
+       "lng": -119.522623,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418169809",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 11:07",
+       "place": "Amtrak Parking Lot",
+       "lat": 34.3967522,
+       "lng": -119.5228245,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418144105",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 11:07",
+       "place": "Amtrak Parking Lot",
+       "lat": 34.3967522,
+       "lng": -119.5228245,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418234219",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 12:40",
+       "place": "499 Linden Ave, Carpinteria US-CA (34.3965,-119.5228)",
+       "lat": 34.396459,
+       "lng": -119.522758,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417936631",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 07:07",
+       "place": "Carpinteria Amtrak Station parking lot",
+       "lat": 34.396649,
+       "lng": -119.5228305,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417683242",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 07:07",
+       "place": "Carpinteria Amtrak Station parking lot",
+       "lat": 34.396649,
+       "lng": -119.5228305,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417683242",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 06:38",
+       "place": "Carpinteria Station Parking (34.3964,-119.5226)",
+       "lat": 34.396441,
+       "lng": -119.522582,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417684302",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 11:32",
+       "place": "Business Park at Mentor Dr. (restricted access)",
+       "lat": 34.4340729,
+       "lng": -119.8124367,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417184893",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-10",
+       "time": "2026-12-10 07:59",
+       "place": "Mission Creek Carrillo to 101",
+       "lat": 34.415422,
+       "lng": -119.701528,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416303852",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "naswar",
+     "latest": "2026-12-23",
+     "first_flagged": "2026-11-29"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Zosterops simplex",
+     "common": "Swinhoe's White-eye",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20010236/medium.jpg",
+      "attribution": "(c) Bronze Cheung Kwok Yee, some rights reserved (CC BY-NC), uploaded by Bronze Cheung Kwok Yee",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S419169051",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 13:33",
+       "place": "1053 Vallecito Rd, Carpinteria US-CA 34.39746, -119.51561",
+       "lat": 34.397459,
+       "lng": -119.515607,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418184313",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 10:19",
+       "place": "Carpinteria Sanitary District",
+       "lat": 34.393497,
+       "lng": -119.517264,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418226358",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 10:19",
+       "place": "Carpinteria Sanitary District",
+       "lat": 34.393497,
+       "lng": -119.517264,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418128861",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 09:11",
+       "place": "Coal Oil Point Natural Reserve--Devereux Lagoon",
+       "lat": 34.4136013,
+       "lng": -119.8756027,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418175825",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 08:49",
+       "place": "UCSB--campus",
+       "lat": 34.4148759,
+       "lng": -119.8450041,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418227441",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 08:49",
+       "place": "UCSB--campus",
+       "lat": 34.4148759,
+       "lng": -119.8450041,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418225269",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:18",
+       "place": "Franklin Park (Santa Barbara Co.)",
+       "lat": 34.4061484,
+       "lng": -119.5180804,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418139919",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:18",
+       "place": "Franklin Park (Santa Barbara Co.)",
+       "lat": 34.4061484,
+       "lng": -119.5180804,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418179028",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:18",
+       "place": "Franklin Park (Santa Barbara Co.)",
+       "lat": 34.4061484,
+       "lng": -119.5180804,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418654126",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "swiwhe1",
+     "latest": "2026-12-23",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
      "sci": "Tyrannus melancholicus",
      "common": "Tropical Kingbird",
      "flags": [
@@ -263,7 +664,7 @@
        "lng": -119.862112,
        "count": 1,
        "url": "https://ebird.org/checklist/S419001622",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -395,8 +796,8 @@
        "lat": 34.4348058,
        "lng": -119.7371793,
        "count": 2,
-       "url": "https://ebird.org/checklist/S419005763",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S419129793",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -749,139 +1150,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Zosterops simplex",
-     "common": "Swinhoe's White-eye",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20010236/medium.jpg",
-      "attribution": "(c) Bronze Cheung Kwok Yee, some rights reserved (CC BY-NC), uploaded by Bronze Cheung Kwok Yee",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 08:06",
-       "place": "Pershing Park",
-       "lat": 34.4083835,
-       "lng": -119.6964902,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418906685",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 13:33",
-       "place": "1053 Vallecito Rd, Carpinteria US-CA 34.39746, -119.51561",
-       "lat": 34.397459,
-       "lng": -119.515607,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418184313",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 10:19",
-       "place": "Carpinteria Sanitary District",
-       "lat": 34.393497,
-       "lng": -119.517264,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418128861",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 10:19",
-       "place": "Carpinteria Sanitary District",
-       "lat": 34.393497,
-       "lng": -119.517264,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418226358",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 09:11",
-       "place": "Coal Oil Point Natural Reserve--Devereux Lagoon",
-       "lat": 34.4136013,
-       "lng": -119.8756027,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418175825",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 08:49",
-       "place": "UCSB--campus",
-       "lat": 34.4148759,
-       "lng": -119.8450041,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418225269",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 08:49",
-       "place": "UCSB--campus",
-       "lat": 34.4148759,
-       "lng": -119.8450041,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418227441",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:18",
-       "place": "Franklin Park (Santa Barbara Co.)",
-       "lat": 34.4061484,
-       "lng": -119.5180804,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418139919",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:18",
-       "place": "Franklin Park (Santa Barbara Co.)",
-       "lat": 34.4061484,
-       "lng": -119.5180804,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418179028",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:18",
-       "place": "Franklin Park (Santa Barbara Co.)",
-       "lat": 34.4061484,
-       "lng": -119.5180804,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418654126",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "swiwhe1",
-     "latest": "2026-12-22",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
      "sci": "Piranga rubra",
      "common": "Summer Tanager",
      "flags": [
@@ -907,7 +1175,7 @@
        "lng": -119.8124367,
        "count": 1,
        "url": "https://ebird.org/checklist/S418889550",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1057,139 +1325,6 @@
      "code": "lotduc",
      "latest": "2026-12-21",
      "first_flagged": "2026-12-21"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Gavia arctica",
-     "common": "Arctic Loon",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437543805/medium.jpg",
-      "attribution": "(c) Aleksandr Tolchkov, some rights reserved (CC BY-NC), uploaded by Aleksandr Tolchkov",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 16:07",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418545594",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 10:37",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418463896",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 08:58",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418457103",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:28",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417673450",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:20",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417707115",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:10",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417755910",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 16:30",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417671949",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 16:04",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417580295",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 16:04",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417580295",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 16:04",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417580295",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "arcloo",
-     "latest": "2026-12-20",
-     "first_flagged": "2026-12-16"
     },
     {
      "taxon_id": null,
@@ -1562,28 +1697,6 @@
        "lat": 34.395577,
        "lng": -119.507798,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418188501",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 13:05",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418188501",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 13:05",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
        "url": "https://ebird.org/checklist/S418232944",
        "quality": "confirmed"
       },
@@ -1596,6 +1709,28 @@
        "lng": -119.507798,
        "count": 1,
        "url": "https://ebird.org/checklist/S418232944",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 13:05",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418188501",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 13:05",
+       "place": "LuBeeland",
+       "lat": 34.395577,
+       "lng": -119.507798,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418188501",
        "quality": "confirmed"
       },
       {
@@ -1668,128 +1803,6 @@
      "code": "tenwar",
      "latest": "2026-12-19",
      "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Leiothlypis ruficapilla",
-     "common": "Nashville Warbler",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380203094/medium.jpg",
-      "attribution": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 12:08",
-       "place": "Carp Amtrak Lot",
-       "lat": 34.396379,
-       "lng": -119.522623,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418169809",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 11:07",
-       "place": "Amtrak Parking Lot",
-       "lat": 34.3967522,
-       "lng": -119.5228245,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418144105",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 11:07",
-       "place": "Amtrak Parking Lot",
-       "lat": 34.3967522,
-       "lng": -119.5228245,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418234219",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 12:40",
-       "place": "499 Linden Ave, Carpinteria US-CA (34.3965,-119.5228)",
-       "lat": 34.396459,
-       "lng": -119.522758,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417936631",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:07",
-       "place": "Carpinteria Amtrak Station parking lot",
-       "lat": 34.396649,
-       "lng": -119.5228305,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417683242",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:07",
-       "place": "Carpinteria Amtrak Station parking lot",
-       "lat": 34.396649,
-       "lng": -119.5228305,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417683242",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 06:38",
-       "place": "Carpinteria Station Parking (34.3964,-119.5226)",
-       "lat": 34.396441,
-       "lng": -119.522582,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417684302",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-14",
-       "time": "2026-12-14 11:32",
-       "place": "Business Park at Mentor Dr. (restricted access)",
-       "lat": 34.4340729,
-       "lng": -119.8124367,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417184893",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 07:59",
-       "place": "Mission Creek Carrillo to 101",
-       "lat": 34.415422,
-       "lng": -119.701528,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416303852",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "naswar",
-     "latest": "2026-12-19",
-     "first_flagged": "2026-11-29"
     },
     {
      "taxon_id": null,
@@ -2395,39 +2408,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S416495358",
        "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 14:25",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416177764",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 14:25",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416177764",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 08:08",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S416145500",
-       "quality": "unreviewed"
       }
      ],
      "code": "gresca",
@@ -2786,6 +2766,38 @@
      "first_flagged": "2026-12-21"
     },
     {
+     "taxon_id": 55534,
+     "sci": "Chaetodon humeralis",
+     "common": "Three-banded Butterflyfish",
+     "flags": [
+      "rare"
+     ],
+     "baseline_count": 2,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259185382/medium.jpeg",
+      "attribution": "(c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-23",
+       "place": "Toro Canyon, CA, US",
+       "lat": 34.3861795028,
+       "lng": -119.5689116725,
+       "url": "https://www.inaturalist.org/observations/421502700",
+       "quality": "research",
+       "obscured": false
+      }
+     ],
+     "latest": "2026-12-23",
+     "first_flagged": "2026-11-26"
+    },
+    {
      "taxon_id": 56381,
      "sci": "Polycera alabe",
      "common": "Ink Stain Dorid",
@@ -2914,35 +2926,6 @@
      ],
      "latest": "2026-12-14",
      "first_flagged": "2026-12-15"
-    },
-    {
-     "taxon_id": 121162,
-     "sci": "Octopus bimaculatus",
-     "common": "Verrill's Two-spot Octopus",
-     "flags": [
-      "rare"
-     ],
-     "baseline_count": 1,
-     "recent_count": 1,
-     "sources": [
-      "inat"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-12-22",
-       "place": "Carpinteria, CA, USA",
-       "lat": 34.3872551842,
-       "lng": -119.5164175778,
-       "url": "https://www.inaturalist.org/observations/421410788",
-       "quality": "needs_id",
-       "obscured": false
-      }
-     ],
-     "unconfirmed": true,
-     "latest": "2026-12-22",
-     "first_flagged": "2026-12-23"
     },
     {
      "taxon_id": 255608,
