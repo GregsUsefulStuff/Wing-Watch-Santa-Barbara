@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-25T10:51:22+00:00",
+ "generated": "2026-12-25T20:42:51+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -507,6 +507,272 @@
     },
     {
      "taxon_id": null,
+     "sci": "Haemorhous cassinii",
+     "common": "Cassin's Finch",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225768/medium.jpg",
+      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 09:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S419637344",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 09:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S419637344",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-24",
+       "time": "2026-12-24 10:30",
+       "place": "Ben Lomond",
+       "lat": 34.4499979,
+       "lng": -119.7189349,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419389120",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-24",
+       "time": "2026-12-24 10:30",
+       "place": "Ben Lomond",
+       "lat": 34.4499979,
+       "lng": -119.7189349,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419389120",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 12:30",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 11,
+       "url": "https://ebird.org/checklist/S419233997",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 12:30",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 11,
+       "url": "https://ebird.org/checklist/S419233997",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 12:30",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 11,
+       "url": "https://ebird.org/checklist/S419233997",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 10:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S418528991",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 10:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S418528991",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 10:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S418528991",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "casfin",
+     "latest": "2026-12-25",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus thyroideus",
+     "common": "Williamson's Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207903479/medium.jpg",
+      "attribution": "no rights reserved, uploaded by Dario Taraborelli",
+      "license": "cc0"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 09:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419637344",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 09:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419637344",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 09:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419637344",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 09:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419637344",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 09:30",
+       "place": "Bella Vista Park",
+       "lat": 34.4386856,
+       "lng": -119.8833291,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419637344",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 08:12",
+       "place": "La Cumbre Peak",
+       "lat": 34.4956226,
+       "lng": -119.7147721,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419624055",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-24",
+       "time": "2026-12-24 11:45",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419477253",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-24",
+       "time": "2026-12-24 11:45",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419477253",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-22",
+       "time": "2026-12-22 11:49",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418951963",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-22",
+       "time": "2026-12-22 11:49",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418951963",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "wilsap",
+     "latest": "2026-12-25",
+     "first_flagged": "2026-11-27"
+    },
+    {
+     "taxon_id": null,
      "sci": "Setophaga graciae",
      "common": "Grace's Warbler",
      "flags": [
@@ -532,244 +798,111 @@
        "lng": -119.525857,
        "count": 1,
        "url": "https://ebird.org/checklist/S419417502",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 09:45",
-       "place": "Catlin circle, Carpenteria ca",
-       "lat": 34.4060448,
-       "lng": -119.5276163,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419188312",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-23",
        "time": "2026-12-23 09:45",
-       "place": "Catlin circle, Carpenteria ca",
-       "lat": 34.4060448,
-       "lng": -119.5276163,
+       "place": "Condo pine trees",
+       "lat": 34.4060049,
+       "lng": -119.5270959,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419188312",
+       "url": "https://ebird.org/checklist/S419192790",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-23",
        "time": "2026-12-23 09:45",
-       "place": "Catlin circle, Carpenteria ca",
-       "lat": 34.4060448,
-       "lng": -119.5276163,
+       "place": "Condo pine trees",
+       "lat": 34.4060049,
+       "lng": -119.5270959,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419188312",
+       "url": "https://ebird.org/checklist/S419192790",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-23",
        "time": "2026-12-23 09:45",
-       "place": "Catlin circle, Carpenteria ca",
-       "lat": 34.4060448,
-       "lng": -119.5276163,
+       "place": "Condo pine trees",
+       "lat": 34.4060049,
+       "lng": -119.5270959,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419188312",
+       "url": "https://ebird.org/checklist/S419192790",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-23",
        "time": "2026-12-23 09:45",
-       "place": "Catlin circle, Carpenteria ca",
-       "lat": 34.4060448,
-       "lng": -119.5276163,
+       "place": "Condo pine trees",
+       "lat": 34.4060049,
+       "lng": -119.5270959,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419188312",
+       "url": "https://ebird.org/checklist/S419192790",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-23",
        "time": "2026-12-23 09:45",
-       "place": "Catlin circle, Carpenteria ca",
-       "lat": 34.4060448,
-       "lng": -119.5276163,
+       "place": "Condo pine trees",
+       "lat": 34.4060049,
+       "lng": -119.5270959,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419188312",
+       "url": "https://ebird.org/checklist/S419192790",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-23",
        "time": "2026-12-23 09:45",
-       "place": "Catlin circle, Carpenteria ca",
-       "lat": 34.4060448,
-       "lng": -119.5276163,
+       "place": "Condo pine trees",
+       "lat": 34.4060049,
+       "lng": -119.5270959,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419188312",
+       "url": "https://ebird.org/checklist/S419192790",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-23",
        "time": "2026-12-23 09:45",
-       "place": "Catlin circle, Carpenteria ca",
-       "lat": 34.4060448,
-       "lng": -119.5276163,
+       "place": "Condo pine trees",
+       "lat": 34.4060049,
+       "lng": -119.5270959,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419188312",
+       "url": "https://ebird.org/checklist/S419192790",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-23",
        "time": "2026-12-23 09:45",
-       "place": "Catlin circle, Carpenteria ca",
-       "lat": 34.4060448,
-       "lng": -119.5276163,
+       "place": "Condo pine trees",
+       "lat": 34.4060049,
+       "lng": -119.5270959,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419188312",
+       "url": "https://ebird.org/checklist/S419192790",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 09:45",
+       "place": "Condo pine trees",
+       "lat": 34.4060049,
+       "lng": -119.5270959,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419192790",
        "quality": "confirmed"
       }
      ],
      "code": "grawar",
      "latest": "2026-12-24",
      "first_flagged": "2026-12-20"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Sphyrapicus thyroideus",
-     "common": "Williamson's Sapsucker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207903479/medium.jpg",
-      "attribution": "no rights reserved, uploaded by Dario Taraborelli",
-      "license": "cc0"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-24",
-       "time": "2026-12-24 11:45",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419477253",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-24",
-       "time": "2026-12-24 11:45",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419477253",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418951963",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418951963",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418951963",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418951963",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418953955",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418953955",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418953955",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418953955",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "wilsap",
-     "latest": "2026-12-24",
-     "first_flagged": "2026-11-27"
     },
     {
      "taxon_id": null,
@@ -797,8 +930,19 @@
        "lat": 34.42119,
        "lng": -119.84824,
        "count": 1,
+       "url": "https://ebird.org/checklist/S419398331",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-24",
+       "time": "2026-12-24 11:45",
+       "place": "Goleta Slough Ecological Reserve--Areas I, J, K, L, M, and N",
+       "lat": 34.42119,
+       "lng": -119.84824,
+       "count": 1,
        "url": "https://ebird.org/checklist/S419420833",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -809,18 +953,7 @@
        "lng": -119.84824,
        "count": 1,
        "url": "https://ebird.org/checklist/S419429114",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-24",
-       "time": "2026-12-24 11:45",
-       "place": "Goleta Slough Ecological Reserve--Areas I, J, K, L, M, and N",
-       "lat": 34.42119,
-       "lng": -119.84824,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419398331",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -906,139 +1039,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Haemorhous cassinii",
-     "common": "Cassin's Finch",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225768/medium.jpg",
-      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-24",
-       "time": "2026-12-24 10:30",
-       "place": "Ben Lomond",
-       "lat": 34.4499979,
-       "lng": -119.7189349,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419389120",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-24",
-       "time": "2026-12-24 10:30",
-       "place": "Ben Lomond",
-       "lat": 34.4499979,
-       "lng": -119.7189349,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419389120",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 12:30",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 11,
-       "url": "https://ebird.org/checklist/S419233997",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 12:30",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 11,
-       "url": "https://ebird.org/checklist/S419233997",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 12:30",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 11,
-       "url": "https://ebird.org/checklist/S419233997",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 10:30",
-       "place": "Bella Vista Park",
-       "lat": 34.4386856,
-       "lng": -119.8833291,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S418528991",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 10:30",
-       "place": "Bella Vista Park",
-       "lat": 34.4386856,
-       "lng": -119.8833291,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S418528991",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 10:30",
-       "place": "Bella Vista Park",
-       "lat": 34.4386856,
-       "lng": -119.8833291,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S418528991",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 10:30",
-       "place": "Bella Vista Park",
-       "lat": 34.4386856,
-       "lng": -119.8833291,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S418528991",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 10:30",
-       "place": "Bella Vista Park",
-       "lat": 34.4386856,
-       "lng": -119.8833291,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S418528991",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "casfin",
-     "latest": "2026-12-24",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
      "sci": "Leiothlypis ruficapilla",
      "common": "Nashville Warbler",
      "flags": [
@@ -1064,95 +1064,7 @@
        "lng": -119.692739,
        "count": 1,
        "url": "https://ebird.org/checklist/S419216675",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419199416",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419199416",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419199416",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419199416",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419203293",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419203293",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419203293",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419203293",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1163,7 +1075,95 @@
        "lng": -119.6944911,
        "count": 1,
        "url": "https://ebird.org/checklist/S419169051",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419169051",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419169051",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419169051",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419199416",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419199416",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419199416",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419199416",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419203293",
+       "quality": "confirmed"
       }
      ],
      "code": "naswar",
@@ -1274,6 +1274,17 @@
        "lat": 34.4154421,
        "lng": -119.6944911,
        "count": 2,
+       "url": "https://ebird.org/checklist/S419169051",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:53",
+       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
+       "lat": 34.4154421,
+       "lng": -119.6944911,
+       "count": 2,
        "url": "https://ebird.org/checklist/S419199416",
        "quality": "confirmed"
       },
@@ -1286,17 +1297,6 @@
        "lng": -119.6944911,
        "count": 2,
        "url": "https://ebird.org/checklist/S419203293",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S419169051",
        "quality": "confirmed"
       },
       {
@@ -2136,47 +2136,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Synthliboramphus antiquus",
-     "common": "Ancient Murrelet",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 09:16",
-       "place": "Loon Pt.",
-       "lat": 34.4145041,
-       "lng": -119.58233,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418132254",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 09:16",
-       "place": "Loon Pt.",
-       "lat": 34.4145041,
-       "lng": -119.58233,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418132254",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "ancmur",
-     "latest": "2026-12-19",
-     "first_flagged": "2026-12-04"
-    },
-    {
-     "taxon_id": null,
      "sci": "Icterus bullockii",
      "common": "Bullock's Oriole",
      "flags": [
@@ -2609,17 +2568,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S417365441",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 12:21",
-       "place": "Evergreen Open Space",
-       "lat": 34.4379162,
-       "lng": -119.8909131,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416519472",
-       "quality": "confirmed"
       }
      ],
      "code": "heptan",
@@ -2680,7 +2628,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 128,
+   "recent_species_total": 130,
    "items": [
     {
      "taxon_id": 97759,
@@ -3236,6 +3184,39 @@
        "lat": 34.3733286857,
        "lng": -119.4784540683,
        "url": "https://www.inaturalist.org/observations/421707730",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-24",
+     "first_flagged": "2026-12-25"
+    },
+    {
+     "taxon_id": 255540,
+     "sci": "Acanthochitona avicula",
+     "common": "Acanthochitona avicula",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/777624155/medium.jpg",
+      "attribution": "(c) James Chapman, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-24",
+       "place": "University of California-Santa Barbara, CA, USA",
+       "lat": 34.4070848895,
+       "lng": -119.8761784001,
+       "url": "https://www.inaturalist.org/observations/421710661",
        "quality": "needs_id",
        "obscured": false
       }
