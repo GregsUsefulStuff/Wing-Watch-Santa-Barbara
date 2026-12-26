@@ -272,5 +272,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319088233/medium.jpeg",
   "attribution": "(c) R Vasconcellos, some rights reserved (CC BY), uploaded by R Vasconcellos",
   "license": "cc-by"
+ },
+ "setophaga palmarum": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496238324/medium.jpeg",
+  "attribution": "(c) burkh4rt, some rights reserved (CC BY-NC)",
+  "license": "cc-by-nc"
  }
 }
