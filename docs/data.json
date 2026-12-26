@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-26T10:22:33+00:00",
+ "generated": "2026-12-26T19:30:21+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -539,6 +539,135 @@
     },
     {
      "taxon_id": null,
+     "sci": "Loxia curvirostra",
+     "common": "Red Crossbill",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-26",
+       "time": "2026-12-26 09:27",
+       "place": "UC Santa Barbara (parent hotspot)",
+       "lat": 34.4123322,
+       "lng": -119.8473099,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S419911545",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 11:44",
+       "place": "Toro Canyon Rd Pines",
+       "lat": 34.446064,
+       "lng": -119.563117,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418170336",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 11:44",
+       "place": "Toro Canyon Rd Pines",
+       "lat": 34.446064,
+       "lng": -119.563117,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418170336",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 11:44",
+       "place": "Toro Canyon Rd Pines",
+       "lat": 34.446064,
+       "lng": -119.563117,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418170336",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:24",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 12,
+       "url": "https://ebird.org/checklist/S418088314",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:24",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 12,
+       "url": "https://ebird.org/checklist/S418091055",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:24",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 12,
+       "url": "https://ebird.org/checklist/S418239097",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 09:15",
+       "place": "Summerland Loop Trail, Santa Barbara US-CA 34.42533, -119.60166",
+       "lat": 34.425327,
+       "lng": -119.601661,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417877651",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 08:19",
+       "place": "Ortega Ridge pines",
+       "lat": 34.428427,
+       "lng": -119.600994,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417679757",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 11:02",
+       "place": "UC Santa Barbara (parent hotspot)",
+       "lat": 34.4123322,
+       "lng": -119.8473099,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417372216",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "redcro",
+     "latest": "2026-12-26",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
      "sci": "Botaurus lentiginosus",
      "common": "American Bittern",
      "flags": [
@@ -560,7 +689,18 @@
        "lng": -119.84975,
        "count": 1,
        "url": "https://ebird.org/checklist/S419675208",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 13:43",
+       "place": "Lake Los Carneros Park",
+       "lat": 34.44322,
+       "lng": -119.84975,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419675208",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -571,7 +711,18 @@
        "lng": -119.84975,
        "count": 1,
        "url": "https://ebird.org/checklist/S419675209",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 13:43",
+       "place": "Lake Los Carneros Park",
+       "lat": 34.44322,
+       "lng": -119.84975,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419675209",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -638,7 +789,7 @@
        "lng": -119.666023,
        "count": 1,
        "url": "https://ebird.org/checklist/S419658035",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -649,7 +800,7 @@
        "lng": -119.666023,
        "count": 1,
        "url": "https://ebird.org/checklist/S419658035",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -660,7 +811,7 @@
        "lng": -119.666023,
        "count": 1,
        "url": "https://ebird.org/checklist/S419658035",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -671,7 +822,7 @@
        "lng": -119.666023,
        "count": 1,
        "url": "https://ebird.org/checklist/S419658035",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "palwar",
@@ -705,7 +856,7 @@
        "lng": -119.8833291,
        "count": 1,
        "url": "https://ebird.org/checklist/S419637344",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -716,7 +867,7 @@
        "lng": -119.8833291,
        "count": 1,
        "url": "https://ebird.org/checklist/S419637344",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -727,7 +878,7 @@
        "lng": -119.8833291,
        "count": 1,
        "url": "https://ebird.org/checklist/S419637344",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -738,7 +889,7 @@
        "lng": -119.8833291,
        "count": 1,
        "url": "https://ebird.org/checklist/S419637344",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -749,7 +900,7 @@
        "lng": -119.8833291,
        "count": 1,
        "url": "https://ebird.org/checklist/S419637344",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -760,7 +911,7 @@
        "lng": -119.7147721,
        "count": 1,
        "url": "https://ebird.org/checklist/S419624055",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -838,7 +989,7 @@
        "lng": -119.8833291,
        "count": 2,
        "url": "https://ebird.org/checklist/S419637344",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -849,7 +1000,7 @@
        "lng": -119.8833291,
        "count": 2,
        "url": "https://ebird.org/checklist/S419637344",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -971,7 +1122,7 @@
        "lng": -119.514876,
        "count": 1,
        "url": "https://ebird.org/checklist/S419692451",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -982,7 +1133,7 @@
        "lng": -119.514876,
        "count": 1,
        "url": "https://ebird.org/checklist/S419692451",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -993,7 +1144,7 @@
        "lng": -119.514876,
        "count": 1,
        "url": "https://ebird.org/checklist/S419692668",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1004,7 +1155,7 @@
        "lng": -119.514876,
        "count": 1,
        "url": "https://ebird.org/checklist/S419692668",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -2112,135 +2263,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Loxia curvirostra",
-     "common": "Red Crossbill",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 11:44",
-       "place": "Toro Canyon Rd Pines",
-       "lat": 34.446064,
-       "lng": -119.563117,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418170336",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 11:44",
-       "place": "Toro Canyon Rd Pines",
-       "lat": 34.446064,
-       "lng": -119.563117,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418170336",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 11:44",
-       "place": "Toro Canyon Rd Pines",
-       "lat": 34.446064,
-       "lng": -119.563117,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418170336",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:24",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 12,
-       "url": "https://ebird.org/checklist/S418088314",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:24",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 12,
-       "url": "https://ebird.org/checklist/S418091055",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:24",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 12,
-       "url": "https://ebird.org/checklist/S418239097",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 09:15",
-       "place": "Summerland Loop Trail, Santa Barbara US-CA 34.42533, -119.60166",
-       "lat": 34.425327,
-       "lng": -119.601661,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S417877651",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 08:19",
-       "place": "Ortega Ridge pines",
-       "lat": 34.428427,
-       "lng": -119.600994,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S417679757",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-15",
-       "time": "2026-12-15 11:02",
-       "place": "UC Santa Barbara (parent hotspot)",
-       "lat": 34.4123322,
-       "lng": -119.8473099,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S417372216",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-15",
-       "time": "2026-12-15 10:54",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S417370797",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "redcro",
-     "latest": "2026-12-19",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
      "sci": "Melospiza georgiana",
      "common": "Swamp Sparrow",
      "flags": [
@@ -2466,105 +2488,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S417693832",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 09:55",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416742035",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 09:55",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416742035",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 09:55",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416742035",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 09:55",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416742035",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 09:55",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416742035",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 09:55",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416742035",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 09:55",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416742035",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 09:55",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416742035",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 09:55",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416742035",
-       "quality": "confirmed"
       }
      ],
      "code": "weskin",
@@ -2598,7 +2521,7 @@
        "lng": -119.829812,
        "count": 1,
        "url": "https://ebird.org/checklist/S417538920",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -2749,7 +2672,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 140,
+   "recent_species_total": 141,
    "items": [
     {
      "taxon_id": 97759,
@@ -3022,6 +2945,48 @@
      ],
      "latest": "2026-12-23",
      "first_flagged": "2026-12-15"
+    },
+    {
+     "taxon_id": 49846,
+     "sci": "Navanax aenigmaticus",
+     "common": "Riddle Navanax",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 2,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/777938975/medium.jpg",
+      "attribution": "(c) Justice, some rights reserved (CC BY-NC-ND)",
+      "license": "cc-by-nc-nd"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-25",
+       "place": "University of California-Santa Barbara, CA, US",
+       "lat": 34.4065701678,
+       "lng": -119.8771723715,
+       "url": "https://www.inaturalist.org/observations/421861306",
+       "quality": "research",
+       "obscured": false
+      },
+      {
+       "source": "inat",
+       "date": "2026-12-23",
+       "place": "Santa Barbara County, CA, USA",
+       "lat": 34.4042563656,
+       "lng": -119.8781667795,
+       "url": "https://www.inaturalist.org/observations/421579905",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "latest": "2026-12-25",
+     "first_flagged": "2026-12-26"
     },
     {
      "taxon_id": 56688,
