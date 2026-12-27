@@ -277,5 +277,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496238324/medium.jpeg",
   "attribution": "(c) burkh4rt, some rights reserved (CC BY-NC)",
   "license": "cc-by-nc"
+ },
+ "calidris himantopus": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231298/medium.jpg",
+  "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "license": "cc-by-nc"
  }
 }
