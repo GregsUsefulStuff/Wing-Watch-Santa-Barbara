@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-29T00:15:05+00:00",
+ "generated": "2026-12-29T11:22:22+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 111,
+   "recent_species_total": 112,
    "items": [
     {
      "taxon_id": 3017,
@@ -373,6 +373,272 @@
     },
     {
      "taxon_id": null,
+     "sci": "Piranga rubra",
+     "common": "Summer Tanager",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21089917/medium.jpg",
+      "attribution": "(c) Josh van der Meulen, some rights reserved (CC BY-NC-ND), uploaded by Josh van der Meulen",
+      "license": "cc-by-nc-nd"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-28",
+       "time": "2026-12-28 15:56",
+       "place": "Hale Park",
+       "lat": 34.4344262,
+       "lng": -119.6573704,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420703234",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-28",
+       "time": "2026-12-28 15:56",
+       "place": "Hale Park",
+       "lat": 34.4344262,
+       "lng": -119.6573704,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420703234",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-22",
+       "time": "2026-12-22 07:54",
+       "place": "Business Park at Mentor Dr. (restricted access)",
+       "lat": 34.4340729,
+       "lng": -119.8124367,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418889550",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 09:30",
+       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
+       "lat": 34.397826,
+       "lng": -119.516145,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418424875",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 09:30",
+       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
+       "lat": 34.397826,
+       "lng": -119.516145,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418424875",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 09:30",
+       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
+       "lat": 34.397826,
+       "lng": -119.516145,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418424875",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 09:30",
+       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
+       "lat": 34.397826,
+       "lng": -119.516145,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418424875",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 09:30",
+       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
+       "lat": 34.397826,
+       "lng": -119.516145,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418424875",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 09:30",
+       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
+       "lat": 34.397826,
+       "lng": -119.516145,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418424875",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 09:30",
+       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
+       "lat": 34.397826,
+       "lng": -119.516145,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418424875",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "sumtan",
+     "latest": "2026-12-28",
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus thyroideus",
+     "common": "Williamson's Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207903479/medium.jpg",
+      "attribution": "no rights reserved, uploaded by Dario Taraborelli",
+      "license": "cc0"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-28",
+       "time": "2026-12-28 15:47",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420696095",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-28",
+       "time": "2026-12-28 15:47",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420696095",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-28",
+       "time": "2026-12-28 15:47",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420696095",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 11:49",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420328828",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 11:49",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420333937",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 08:28",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420251580",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 08:28",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420251580",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 08:28",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420251580",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 08:28",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420251580",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 08:28",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420255803",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "wilsap",
+     "latest": "2026-12-28",
+     "first_flagged": "2026-11-27"
+    },
+    {
+     "taxon_id": null,
      "sci": "Loxia curvirostra",
      "common": "Red Crossbill",
      "flags": [
@@ -394,7 +660,7 @@
        "lng": -119.8124367,
        "count": 2,
        "url": "https://ebird.org/checklist/S420688903",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -405,7 +671,7 @@
        "lng": -119.825656,
        "count": 7,
        "url": "https://ebird.org/checklist/S420663947",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -427,7 +693,7 @@
        "lng": -119.85502,
        "count": 2,
        "url": "https://ebird.org/checklist/S420627763",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -605,7 +871,7 @@
        "lng": -119.845165,
        "count": 1,
        "url": "https://ebird.org/checklist/S420672092",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -616,7 +882,7 @@
        "lng": -119.845165,
        "count": 1,
        "url": "https://ebird.org/checklist/S420672092",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -627,7 +893,7 @@
        "lng": -119.845165,
        "count": 1,
        "url": "https://ebird.org/checklist/S420672092",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -638,7 +904,7 @@
        "lng": -119.845165,
        "count": 1,
        "url": "https://ebird.org/checklist/S420446093",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -713,139 +979,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Sphyrapicus thyroideus",
-     "common": "Williamson's Sapsucker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207903479/medium.jpg",
-      "attribution": "no rights reserved, uploaded by Dario Taraborelli",
-      "license": "cc0"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420328828",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 11:49",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420333937",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420251580",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420251580",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420251580",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420251580",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420255803",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420255803",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420255803",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420255803",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "wilsap",
-     "latest": "2026-12-27",
-     "first_flagged": "2026-11-27"
-    },
-    {
-     "taxon_id": null,
      "sci": "Haemorhous cassinii",
      "common": "Cassin's Finch",
      "flags": [
@@ -871,7 +1004,7 @@
        "lng": -119.8836064,
        "count": 15,
        "url": "https://ebird.org/checklist/S420328828",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -882,7 +1015,7 @@
        "lng": -119.8836064,
        "count": 15,
        "url": "https://ebird.org/checklist/S420333937",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1930,139 +2063,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Piranga rubra",
-     "common": "Summer Tanager",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21089917/medium.jpg",
-      "attribution": "(c) Josh van der Meulen, some rights reserved (CC BY-NC-ND), uploaded by Josh van der Meulen",
-      "license": "cc-by-nc-nd"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 07:54",
-       "place": "Business Park at Mentor Dr. (restricted access)",
-       "lat": 34.4340729,
-       "lng": -119.8124367,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418889550",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 09:30",
-       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
-       "lat": 34.397826,
-       "lng": -119.516145,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418424875",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 09:30",
-       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
-       "lat": 34.397826,
-       "lng": -119.516145,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418424875",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 09:30",
-       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
-       "lat": 34.397826,
-       "lng": -119.516145,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418424875",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 09:30",
-       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
-       "lat": 34.397826,
-       "lng": -119.516145,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418424875",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 09:30",
-       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
-       "lat": 34.397826,
-       "lng": -119.516145,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418424875",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 09:30",
-       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
-       "lat": 34.397826,
-       "lng": -119.516145,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418424875",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 09:30",
-       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
-       "lat": 34.397826,
-       "lng": -119.516145,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418424875",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 09:30",
-       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
-       "lat": 34.397826,
-       "lng": -119.516145,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418424875",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 09:30",
-       "place": "Eugenia Tree, Carpinteria US-CA (34.3978,-119.5161)",
-       "lat": 34.397826,
-       "lng": -119.516145,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418424875",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "sumtan",
-     "latest": "2026-12-22",
-     "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
      "sci": "Clangula hyemalis",
      "common": "Long-tailed Duck",
      "flags": [
@@ -2430,7 +2430,7 @@
        "lat": 34.41986,
        "lng": -119.83892,
        "count": 1,
-       "url": "https://ebird.org/checklist/S420591406",
+       "url": "https://ebird.org/checklist/S417949146",
        "quality": "confirmed"
       },
       {
@@ -2441,7 +2441,7 @@
        "lat": 34.41986,
        "lng": -119.83892,
        "count": 1,
-       "url": "https://ebird.org/checklist/S417949146",
+       "url": "https://ebird.org/checklist/S420591406",
        "quality": "confirmed"
       }
      ],
@@ -2609,7 +2609,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 142,
+   "recent_species_total": 143,
    "items": [
     {
      "taxon_id": 97759,
@@ -3133,6 +3133,39 @@
      "first_flagged": "2026-12-27"
     },
     {
+     "taxon_id": 213402,
+     "sci": "Ammodytes americanus",
+     "common": "American Sand Lance",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779004742/medium.jpg",
+      "attribution": "(c) nativefisherman, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-28",
+       "place": "W Cabrillo Blvd, Santa Barbara, CA, US",
+       "lat": 34.4075883333,
+       "lng": -119.6925033333,
+       "url": "https://www.inaturalist.org/observations/422382067",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-28",
+     "first_flagged": "2026-12-29"
+    },
+    {
      "taxon_id": 255540,
      "sci": "Acanthochitona avicula",
      "common": "Acanthochitona avicula",
@@ -3460,7 +3493,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 65,
+   "recent_species_total": 67,
    "items": [
     {
      "taxon_id": 52982,
@@ -3689,6 +3722,39 @@
      "unconfirmed": true,
      "latest": "2026-12-22",
      "first_flagged": "2026-12-23"
+    },
+    {
+     "taxon_id": 321240,
+     "sci": "Feralia februalis",
+     "common": "Feralia februalis",
+     "flags": [
+      "rare"
+     ],
+     "baseline_count": 2,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778684268/medium.jpg",
+      "attribution": "(c) cblack___, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-27",
+       "place": "Mission Canyon, CA 93105, USA",
+       "lat": 34.4565166667,
+       "lng": -119.7171944444,
+       "url": "https://www.inaturalist.org/observations/422225907",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-27",
+     "first_flagged": "2026-12-29"
     },
     {
      "taxon_id": 396652,
@@ -4015,6 +4081,39 @@
      ],
      "latest": "2026-12-16",
      "first_flagged": "2026-12-24"
+    },
+    {
+     "taxon_id": 1124196,
+     "sci": "Lonicerae lonicera",
+     "common": "Honeysuckle gall midge",
+     "flags": [
+      "rare"
+     ],
+     "baseline_count": 2,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778957168/medium.jpg",
+      "attribution": "(c) crissyslaughter, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-28",
+       "place": "Paradise Park, Santa Barbara, CA, US",
+       "lat": 34.5412783333,
+       "lng": -119.809455,
+       "url": "https://www.inaturalist.org/observations/422359358",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-28",
+     "first_flagged": "2026-12-29"
     }
    ]
   }
