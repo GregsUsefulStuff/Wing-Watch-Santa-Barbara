@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-30T10:57:45+00:00",
+ "generated": "2026-12-30T21:29:37+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 116,
+   "recent_species_total": 119,
    "items": [
     {
      "taxon_id": 3017,
@@ -302,37 +302,14 @@
        "quality": "unreviewed"
       },
       {
-       "source": "ebird",
+       "source": "inat",
        "date": "2026-12-16",
-       "time": "2026-12-16 16:04",
        "place": "Goleta Beach Park (including east end of Goleta Slough)",
        "lat": 34.4171771,
        "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417580295",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 16:04",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417580295",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 16:04",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417580295",
-       "quality": "unreviewed"
+       "url": "https://www.inaturalist.org/observations/421484847",
+       "quality": "research",
+       "obscured": false
       }
      ],
      "code": "arcloo",
@@ -797,7 +774,7 @@
        "lng": -119.9040073,
        "count": 1,
        "url": "https://ebird.org/checklist/S420978051",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -808,7 +785,7 @@
        "lng": -119.9040073,
        "count": 1,
        "url": "https://ebird.org/checklist/S420978051",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -819,7 +796,7 @@
        "lng": -119.9040073,
        "count": 1,
        "url": "https://ebird.org/checklist/S420978051",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -830,7 +807,7 @@
        "lng": -119.9040073,
        "count": 1,
        "url": "https://ebird.org/checklist/S420978051",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "rensap",
@@ -864,7 +841,7 @@
        "lng": -119.9040073,
        "count": 1,
        "url": "https://ebird.org/checklist/S420978051",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -875,7 +852,7 @@
        "lng": -119.9040073,
        "count": 1,
        "url": "https://ebird.org/checklist/S420956037",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -886,7 +863,7 @@
        "lng": -119.9040073,
        "count": 1,
        "url": "https://ebird.org/checklist/S421041614",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -897,7 +874,7 @@
        "lng": -119.9040073,
        "count": 1,
        "url": "https://ebird.org/checklist/S421042591",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "yebsap",
@@ -1082,7 +1059,7 @@
        "lng": -119.8473099,
        "count": 4,
        "url": "https://ebird.org/checklist/S420666358",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1855,17 +1832,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S417903286",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 12:32",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417569503",
-       "quality": "confirmed"
       }
      ],
      "code": "amebit",
@@ -2616,40 +2582,6 @@
      "code": "weskin",
      "latest": "2026-12-17",
      "first_flagged": "2026-12-13"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Aythya marila",
-     "common": "Greater Scaup",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96033692/medium.jpg",
-      "attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева",
-      "license": "cc-by-nc-nd"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 10:08",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417538920",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "gresca",
-     "latest": "2026-12-16",
-     "first_flagged": "2026-11-26"
     }
    ]
   },
@@ -2664,7 +2596,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 143,
+   "recent_species_total": 146,
    "items": [
     {
      "taxon_id": 97759,
@@ -3266,7 +3198,7 @@
       "inat"
      ],
      "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776955077/medium.jpg",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776956578/medium.jpg",
       "attribution": "(c) wingblossoms, some rights reserved (CC BY-NC)",
       "license": "cc-by-nc"
      },
@@ -3478,6 +3410,39 @@
      "first_flagged": "2026-12-26"
     },
     {
+     "taxon_id": 973097,
+     "sci": "Lottia conus",
+     "common": "Test's Limpet",
+     "flags": [
+      "off_season"
+     ],
+     "baseline_count": 5,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779521759/medium.jpg",
+      "attribution": "(c) Maureen Claffey, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-25",
+       "place": "Summerland, CA, US",
+       "lat": 34.4123547074,
+       "lng": -119.5769277771,
+       "url": "https://www.inaturalist.org/observations/422640123",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-25",
+     "first_flagged": "2026-12-30"
+    },
+    {
      "taxon_id": 1316645,
      "sci": "Halichoeres californicus",
      "common": "Señorita Wrasse",
@@ -3548,7 +3513,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 67,
+   "recent_species_total": 68,
    "items": [
     {
      "taxon_id": 52982,
@@ -4135,6 +4100,39 @@
      "unconfirmed": true,
      "latest": "2026-12-28",
      "first_flagged": "2026-12-29"
+    },
+    {
+     "taxon_id": 1284023,
+     "sci": "Scaptomyza terminalis",
+     "common": "Scaptomyza terminalis",
+     "flags": [
+      "rare"
+     ],
+     "baseline_count": 2,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779594966/medium.jpg",
+      "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-29",
+       "place": "Carpinteria, CA, USA",
+       "lat": 34.3981466315,
+       "lng": -119.5162493603,
+       "url": "https://www.inaturalist.org/observations/422684269",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-29",
+     "first_flagged": "2026-12-08"
     }
    ]
   }

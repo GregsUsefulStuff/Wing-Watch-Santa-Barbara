@@ -449,7 +449,7 @@
  },
  "land:scaptomyza terminalis": {
   "first_flagged": "2026-12-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-30"
  },
  "birds:melanitta americana": {
   "first_flagged": "2026-12-10",
@@ -776,6 +776,10 @@
   "last_seen": "2026-12-30"
  },
  "birds:sphyrapicus nuchalis": {
+  "first_flagged": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ "sea-life:lottia conus": {
   "first_flagged": "2026-12-30",
   "last_seen": "2026-12-30"
  }
