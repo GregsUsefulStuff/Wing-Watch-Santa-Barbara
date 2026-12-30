@@ -287,5 +287,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294094189/medium.jpeg",
   "attribution": "(c) scaup, some rights reserved (CC BY)",
   "license": "cc-by"
+ },
+ "sphyrapicus nuchalis": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26994711/medium.jpeg",
+  "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
+  "license": "cc-by-nc"
  }
 }

@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-29T21:52:50+00:00",
+ "generated": "2026-12-30T10:57:45+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 113,
+   "recent_species_total": 116,
    "items": [
     {
      "taxon_id": 3017,
@@ -392,13 +392,46 @@
       {
        "source": "ebird",
        "date": "2026-12-29",
+       "time": "2026-12-29 15:50",
+       "place": "Bella park",
+       "lat": 34.437268,
+       "lng": -119.8840212,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421030387",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
        "time": "2026-12-29 12:53",
        "place": "Bella Vista OSP",
        "lat": 34.438363,
        "lng": -119.8836064,
        "count": 1,
        "url": "https://ebird.org/checklist/S420977367",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:53",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420977367",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:53",
+       "place": "Bella Vista OSP",
+       "lat": 34.438363,
+       "lng": -119.8836064,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420977367",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -453,39 +486,6 @@
        "lng": -119.8836064,
        "count": 1,
        "url": "https://ebird.org/checklist/S420333937",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420251580",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420251580",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 08:28",
-       "place": "Bella Vista OSP",
-       "lat": 34.438363,
-       "lng": -119.8836064,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420251580",
        "quality": "confirmed"
       },
       {
@@ -664,7 +664,18 @@
        "lng": -119.8473099,
        "count": 1,
        "url": "https://ebird.org/checklist/S420955972",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 09:47",
+       "place": "UC Santa Barbara (parent hotspot)",
+       "lat": 34.4123322,
+       "lng": -119.8473099,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420955972",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -675,7 +686,18 @@
        "lng": -119.8473099,
        "count": 1,
        "url": "https://ebird.org/checklist/S420955973",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 09:47",
+       "place": "UC Santa Barbara (parent hotspot)",
+       "lat": 34.4123322,
+       "lng": -119.8473099,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420955973",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -740,35 +762,80 @@
        "lat": 34.4154421,
        "lng": -119.6944911,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419199416",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419199416",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:53",
-       "place": "401 State Street, Santa Barbara, California, US (34.415, -119.694)",
-       "lat": 34.4154421,
-       "lng": -119.6944911,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419199416",
+       "url": "https://ebird.org/checklist/S419169051",
        "quality": "confirmed"
       }
      ],
      "code": "naswar",
      "latest": "2026-12-29",
      "first_flagged": "2026-11-29"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus nuchalis",
+     "common": "Red-naped Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26994711/medium.jpeg",
+      "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 08:05",
+       "place": "Rancho Santa Barbara (aka Lone Star Ranch, restricted access)",
+       "lat": 34.5542546,
+       "lng": -119.9040073,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420978051",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 08:05",
+       "place": "Rancho Santa Barbara (aka Lone Star Ranch, restricted access)",
+       "lat": 34.5542546,
+       "lng": -119.9040073,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420978051",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 08:05",
+       "place": "Rancho Santa Barbara (aka Lone Star Ranch, restricted access)",
+       "lat": 34.5542546,
+       "lng": -119.9040073,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420978051",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 08:05",
+       "place": "Rancho Santa Barbara (aka Lone Star Ranch, restricted access)",
+       "lat": 34.5542546,
+       "lng": -119.9040073,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420978051",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "rensap",
+     "latest": "2026-12-29",
+     "first_flagged": "2026-12-30"
     },
     {
      "taxon_id": null,
@@ -791,12 +858,45 @@
       {
        "source": "ebird",
        "date": "2026-12-29",
+       "time": "2026-12-29 08:05",
+       "place": "Rancho Santa Barbara (aka Lone Star Ranch, restricted access)",
+       "lat": 34.5542546,
+       "lng": -119.9040073,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420978051",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
        "time": "2026-12-29 07:59",
        "place": "Rancho Santa Barbara (aka Lone Star Ranch, restricted access)",
        "lat": 34.5542546,
        "lng": -119.9040073,
-       "count": 3,
+       "count": 1,
        "url": "https://ebird.org/checklist/S420956037",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 07:59",
+       "place": "Rancho Santa Barbara (aka Lone Star Ranch, restricted access)",
+       "lat": 34.5542546,
+       "lng": -119.9040073,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421041614",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 07:59",
+       "place": "Rancho Santa Barbara (aka Lone Star Ranch, restricted access)",
+       "lat": 34.5542546,
+       "lng": -119.9040073,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421042591",
        "quality": "unreviewed"
       }
      ],
@@ -3448,7 +3548,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 68,
+   "recent_species_total": 67,
    "items": [
     {
      "taxon_id": 52982,
@@ -3613,39 +3713,6 @@
      "first_flagged": "2026-12-18"
     },
     {
-     "taxon_id": 304742,
-     "sci": "Otiorhynchus cribricollis",
-     "common": "Cribrate Weevil",
-     "flags": [
-      "rare"
-     ],
-     "baseline_count": 2,
-     "recent_count": 1,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778938750/medium.jpg",
-      "attribution": "(c) llamallamamama, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-12-28",
-       "place": "Santa Barbara",
-       "lat": 34.4325790405,
-       "lng": -119.6583023071,
-       "url": "https://www.inaturalist.org/observations/422351405",
-       "quality": "needs_id",
-       "obscured": false
-      }
-     ],
-     "unconfirmed": true,
-     "latest": "2026-12-28",
-     "first_flagged": "2026-12-29"
-    },
-    {
      "taxon_id": 311417,
      "sci": "Lantanophaga pusillidactylus",
      "common": "Lantana Plume Moth",
@@ -3801,11 +3868,10 @@
        "lat": 34.458395,
        "lng": -119.7659133333,
        "url": "https://www.inaturalist.org/observations/420502949",
-       "quality": "needs_id",
+       "quality": "research",
        "obscured": false
       }
      ],
-     "unconfirmed": true,
      "latest": "2026-12-16",
      "first_flagged": "2026-12-16"
     },

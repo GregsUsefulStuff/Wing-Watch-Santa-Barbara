@@ -13,19 +13,19 @@
  },
  "birds:zosterops simplex": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:tyrannus melancholicus": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:loxia curvirostra": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:botaurus lentiginosus": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:parkesia noveboracensis": {
   "first_flagged": "2026-11-26",
@@ -33,11 +33,11 @@
  },
  "birds:leiothlypis peregrina": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:aythya marila": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:zenaida asiatica": {
   "first_flagged": "2026-11-26",
@@ -45,7 +45,7 @@
  },
  "birds:piranga rubra": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:piranga flava": {
   "first_flagged": "2026-11-26",
@@ -53,15 +53,15 @@
  },
  "birds:haemorhous cassinii": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:tringa flavipes": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:stelgidopteryx serripennis": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:buteo albonotatus": {
   "first_flagged": "2026-11-26",
@@ -113,7 +113,7 @@
  },
  "sea-life:chaetodon humeralis": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:abudefduf troschelii": {
   "first_flagged": "2026-11-26",
@@ -129,7 +129,7 @@
  },
  "sea-life:pelia tumida": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:turritella cooperi": {
   "first_flagged": "2026-11-26",
@@ -225,7 +225,7 @@
  },
  "birds:sphyrapicus thyroideus": {
   "first_flagged": "2026-11-27",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:morone saxatilis": {
   "first_flagged": "2026-11-27",
@@ -277,11 +277,11 @@
  },
  "birds:columba livia": {
   "first_flagged": "2026-11-29",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:melospiza georgiana": {
   "first_flagged": "2026-11-29",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:calcarius lapponicus": {
   "first_flagged": "2026-11-29",
@@ -289,7 +289,7 @@
  },
  "birds:leiothlypis ruficapilla": {
   "first_flagged": "2026-11-29",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:epopella plicata": {
   "first_flagged": "2026-11-30",
@@ -469,7 +469,7 @@
  },
  "birds:tyrannus verticalis": {
   "first_flagged": "2026-12-13",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:blattella germanica": {
   "first_flagged": "2026-12-13",
@@ -521,7 +521,7 @@
  },
  "sea-life:jorunna pardus": {
   "first_flagged": "2026-12-15",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:atractoscion nobilis": {
   "first_flagged": "2026-12-15",
@@ -533,19 +533,19 @@
  },
  "birds:gavia arctica": {
   "first_flagged": "2026-12-16",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:tachinaephagus zealandicus": {
   "first_flagged": "2026-12-16",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:cnemotettix bifasciatus": {
   "first_flagged": "2026-12-16",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:scobicia suturalis": {
   "first_flagged": "2026-12-16",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:ambigolimax valentianus": {
   "first_flagged": "2026-12-17",
@@ -553,7 +553,7 @@
  },
  "birds:spizella passerina": {
   "first_flagged": "2026-12-17",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:spilogale gracilis": {
   "first_flagged": "2026-12-17",
@@ -565,39 +565,39 @@
  },
  "land:stigmella heteromelis": {
   "first_flagged": "2026-12-17",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:drosophila melanogaster": {
   "first_flagged": "2026-12-18",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:euxoa auxiliaris": {
   "first_flagged": "2026-12-18",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:philodromus rufus": {
   "first_flagged": "2026-12-18",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:calypte costae": {
   "first_flagged": "2026-12-18",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:calliphora latifrons": {
   "first_flagged": "2026-12-18",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:ardea ibis": {
   "first_flagged": "2026-12-19",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:icterus bullockii": {
   "first_flagged": "2026-12-19",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:setophaga graciae": {
   "first_flagged": "2026-12-20",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:mergus merganser": {
   "first_flagged": "2026-12-20",
@@ -605,7 +605,7 @@
  },
  "birds:melanitta deglandi": {
   "first_flagged": "2026-12-20",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:selasphorus rufus": {
   "first_flagged": "2026-12-20",
@@ -617,11 +617,11 @@
  },
  "birds:pelecanus occidentalis": {
   "first_flagged": "2026-12-20",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:clangula hyemalis": {
   "first_flagged": "2026-12-21",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:cucumaria salma": {
   "first_flagged": "2026-12-21",
@@ -633,23 +633,23 @@
  },
  "land:lineodes integra": {
   "first_flagged": "2026-12-21",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:felimare californiensis": {
   "first_flagged": "2026-12-22",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:saissetia oleae": {
   "first_flagged": "2026-12-22",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:oregonia gracilis": {
   "first_flagged": "2026-12-22",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:ophiopteris papillosa": {
   "first_flagged": "2026-12-23",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:octopus bimaculatus": {
   "first_flagged": "2026-12-23",
@@ -657,15 +657,15 @@
  },
  "sea-life:lytechinus pictus": {
   "first_flagged": "2026-12-23",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:astrangia haimei": {
   "first_flagged": "2026-12-23",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:lantanophaga pusillidactylus": {
   "first_flagged": "2026-12-23",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:eutrichota nigrifemur": {
   "first_flagged": "2026-12-23",
@@ -673,87 +673,87 @@
  },
  "birds:sula dactylatra": {
   "first_flagged": "2026-12-24",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:chromis punctipinnis": {
   "first_flagged": "2026-12-24",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:halichoeres californicus": {
   "first_flagged": "2026-12-24",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:medetera apicalis": {
   "first_flagged": "2026-12-24",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:chthamalus fissus": {
   "first_flagged": "2026-12-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:breviturma paucigranulata": {
   "first_flagged": "2026-12-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:acanthochitona avicula": {
   "first_flagged": "2026-12-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:cygnus atratus": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:setophaga palmarum": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:emarcusia morroensis": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:lepidozona cooperi": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:renilla reniformis": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:alope orientalis": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:largus cinctus": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:brachydeutera sturtevanti": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:amblyderus parviceps": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:diplolepis rosaefolii": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:navanax aenigmaticus": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:calidris himantopus": {
   "first_flagged": "2026-12-27",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:brachidontes adamsianus": {
   "first_flagged": "2026-12-27",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "sea-life:eulithidium comptum": {
   "first_flagged": "2026-12-29",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:otiorhynchus cribricollis": {
   "first_flagged": "2026-12-29",
@@ -761,18 +761,22 @@
  },
  "sea-life:ammodytes americanus": {
   "first_flagged": "2026-12-29",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:feralia februalis": {
   "first_flagged": "2026-12-29",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "land:lonicerae lonicera": {
   "first_flagged": "2026-12-29",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:sphyrapicus varius": {
   "first_flagged": "2026-12-29",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
+ },
+ "birds:sphyrapicus nuchalis": {
+  "first_flagged": "2026-12-30",
+  "last_seen": "2026-12-30"
  }
 }
