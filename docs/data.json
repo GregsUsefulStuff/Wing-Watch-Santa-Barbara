@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-31T11:18:44+00:00",
+ "generated": "2026-12-31T21:27:34+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -238,6 +238,80 @@
     },
     {
      "taxon_id": null,
+     "sci": "Icterus bullockii",
+     "common": "Bullock's Oriole",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-31",
+       "time": "2026-12-31 11:57",
+       "place": "Santa Barbara Yard List",
+       "lat": 34.4074587,
+       "lng": -119.7052314,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421570499",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:59",
+       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
+       "lat": 34.402921,
+       "lng": -119.465202,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418101014",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:59",
+       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
+       "lat": 34.402921,
+       "lng": -119.465202,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418101014",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:59",
+       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
+       "lat": 34.402921,
+       "lng": -119.465202,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418226391",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 07:59",
+       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
+       "lat": 34.402921,
+       "lng": -119.465202,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418226391",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "bulori",
+     "latest": "2026-12-31",
+     "first_flagged": "2026-12-19"
+    },
+    {
+     "taxon_id": null,
      "sci": "Synthliboramphus antiquus",
      "common": "Ancient Murrelet",
      "flags": [
@@ -338,7 +412,7 @@
        "lng": -119.8836064,
        "count": 4,
        "url": "https://ebird.org/checklist/S421277543",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -471,7 +545,7 @@
        "lng": -119.8836064,
        "count": 1,
        "url": "https://ebird.org/checklist/S421277543",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -493,7 +567,7 @@
        "lng": -119.8836064,
        "count": 1,
        "url": "https://ebird.org/checklist/S421306572",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -733,7 +807,7 @@
        "lng": -119.845165,
        "count": 1,
        "url": "https://ebird.org/checklist/S420963366",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -2118,17 +2192,6 @@
        "count": 2,
        "url": "https://ebird.org/checklist/S419129793",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 08:50",
-       "place": "Camino del Circulo, Santa Barbara US-CA 34.44863, -119.76626",
-       "lat": 34.44863,
-       "lng": -119.766257,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S417696981",
-       "quality": "confirmed"
       }
      ],
      "code": "chispa",
@@ -2229,39 +2292,6 @@
        "lng": -119.829812,
        "count": 1,
        "url": "https://ebird.org/checklist/S418457103",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:28",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417673450",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:20",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417707115",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:10",
-       "place": "Goleta Beach Park (including east end of Goleta Slough)",
-       "lat": 34.4171771,
-       "lng": -119.829812,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417755910",
        "quality": "unreviewed"
       }
      ],
@@ -2374,28 +2404,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S417874626",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:31",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417920110",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 07:31",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417958775",
-       "quality": "confirmed"
       }
      ],
      "code": "tenwar",
@@ -2469,69 +2477,6 @@
      "code": "whwsco2",
      "latest": "2026-12-19",
      "first_flagged": "2026-12-20"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Icterus bullockii",
-     "common": "Bullock's Oriole",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:59",
-       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
-       "lat": 34.402921,
-       "lng": -119.465202,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418101014",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:59",
-       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
-       "lat": 34.402921,
-       "lng": -119.465202,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418101014",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:59",
-       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
-       "lat": 34.402921,
-       "lng": -119.465202,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418226391",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-19",
-       "time": "2026-12-19 07:59",
-       "place": "7117 Gobernador Canyon Rd, Carpinteria US-CA (34.4029,-119.4652)",
-       "lat": 34.402921,
-       "lng": -119.465202,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418226391",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "bulori",
-     "latest": "2026-12-19",
-     "first_flagged": "2026-12-19"
     },
     {
      "taxon_id": null,
@@ -2611,40 +2556,6 @@
      "code": "nrwswa",
      "latest": "2026-12-18",
      "first_flagged": "2026-11-26"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Tyrannus verticalis",
-     "common": "Western Kingbird",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123007/medium.jpg",
-      "attribution": "(c) Bill Bouton, some rights reserved (CC BY-SA)",
-      "license": "cc-by-sa"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 09:04",
-       "place": "Elings Park",
-       "lat": 34.4098484,
-       "lng": -119.7349691,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417693832",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "weskin",
-     "latest": "2026-12-17",
-     "first_flagged": "2026-12-13"
     }
    ]
   },
