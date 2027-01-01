@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2027-01-01T11:30:08+00:00",
+ "generated": "2027-01-01T21:44:31+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 115,
+   "recent_species_total": 116,
    "items": [
     {
      "taxon_id": 3017,
@@ -252,6 +252,17 @@
      "sightings": [
       {
        "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 07:17",
+       "place": "Noah's House near LLC",
+       "lat": 34.442405,
+       "lng": -119.8426241,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421805798",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
        "date": "2026-12-31",
        "time": "2026-12-31 15:30",
        "place": "Business Park at Mentor Dr. (restricted access)",
@@ -348,21 +359,10 @@
        "count": 30,
        "url": "https://ebird.org/checklist/S420356394",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:00",
-       "place": "UCSB--Campus Lagoon",
-       "lat": 34.4076516,
-       "lng": -119.845165,
-       "count": null,
-       "url": "https://ebird.org/checklist/S420319670",
-       "quality": "confirmed"
       }
      ],
      "code": "redcro",
-     "latest": "2026-12-31",
+     "latest": "2027-01-01",
      "first_flagged": "2026-11-26"
     },
     {
@@ -1563,17 +1563,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S418234123",
        "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 07:14",
-       "place": "Mission Creek Carrillo to 101",
-       "lat": 34.415422,
-       "lng": -119.701528,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417859818",
-       "quality": "unreviewed"
       }
      ],
      "code": "coshum",
@@ -1913,17 +1902,6 @@
        "lng": -119.84975,
        "count": 1,
        "url": "https://ebird.org/checklist/S419675209",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 10:12",
-       "place": "Lake Los Carneros Park",
-       "lat": 34.44322,
-       "lng": -119.84975,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417903286",
        "quality": "confirmed"
       }
      ],
@@ -2405,50 +2383,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S418232944",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 13:40",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417925051",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 13:40",
-       "place": "LuBeeland",
-       "lat": 34.395577,
-       "lng": -119.507798,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417958770",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 12:40",
-       "place": "499 Linden Ave, Carpinteria US-CA (34.3965,-119.5228)",
-       "lat": 34.396459,
-       "lng": -119.522758,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417936631",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 09:22",
-       "place": "Amtrak Station",
-       "lat": 34.396674,
-       "lng": -119.522595,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417874626",
-       "quality": "confirmed"
       }
      ],
      "code": "tenwar",
@@ -2556,51 +2490,6 @@
      "code": "brnpel3",
      "latest": "2026-12-19",
      "first_flagged": "2026-12-20"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Stelgidopteryx serripennis",
-     "common": "Northern Rough-winged Swallow",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206149012/medium.jpg",
-      "attribution": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 08:02",
-       "place": "Goleta Slough Ecological Reserve--Areas A + H",
-       "lat": 34.41986,
-       "lng": -119.83892,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417949146",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 08:02",
-       "place": "Goleta Slough Ecological Reserve--Areas A + H",
-       "lat": 34.41986,
-       "lng": -119.83892,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420591406",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "nrwswa",
-     "latest": "2026-12-18",
-     "first_flagged": "2026-11-26"
     }
    ]
   },
@@ -2615,7 +2504,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 139,
+   "recent_species_total": 141,
    "items": [
     {
      "taxon_id": 97759,
@@ -3366,7 +3255,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 54,
+   "recent_species_total": 56,
    "items": [
     {
      "taxon_id": 1284023,
@@ -3606,6 +3495,39 @@
      ],
      "latest": "2026-12-21",
      "first_flagged": "2026-12-22"
+    },
+    {
+     "taxon_id": 418046,
+     "sci": "Hydrellia griseola",
+     "common": "Smaller Rice Leafminer",
+     "flags": [
+      "rare"
+     ],
+     "baseline_count": 1,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/780019320/medium.jpg",
+      "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-29",
+       "place": "Carpinteria, CA, USA",
+       "lat": 34.398190895,
+       "lng": -119.5162574069,
+       "url": "https://www.inaturalist.org/observations/422892509",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-29",
+     "first_flagged": "2026-12-07"
     },
     {
      "taxon_id": 471750,
