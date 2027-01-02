@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2027-01-01T21:44:31+00:00",
+ "generated": "2027-01-02T10:37:58+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 116,
+   "recent_species_total": 119,
    "items": [
     {
      "taxon_id": 3017,
@@ -364,6 +364,36 @@
      "code": "redcro",
      "latest": "2027-01-01",
      "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Larus hyperboreus x glaucescens",
+     "common": "Glaucous x Glaucous-winged Gull (hybrid)",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-31",
+       "time": "2026-12-31 15:00",
+       "place": "Mission Creek outflow",
+       "lat": 34.4127959,
+       "lng": -119.6869361,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422102668",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "x00048",
+     "latest": "2026-12-31",
+     "first_flagged": "2027-01-02"
     },
     {
      "taxon_id": null,
@@ -2450,7 +2480,7 @@
        "lng": -119.58233,
        "count": 1,
        "url": "https://ebird.org/checklist/S418132254",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "whwsco2",
@@ -2484,7 +2514,7 @@
        "lng": -119.4745197,
        "count": 3,
        "url": "https://ebird.org/checklist/S418140019",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "brnpel3",
@@ -2504,7 +2534,7 @@
    "id": "sea-life",
    "label": "Other sea life",
    "emoji": "🐙",
-   "recent_species_total": 141,
+   "recent_species_total": 142,
    "items": [
     {
      "taxon_id": 97759,
@@ -3217,6 +3247,39 @@
      "first_flagged": "2026-12-24"
     },
     {
+     "taxon_id": 1402453,
+     "sci": "Ambigolimax parvipenis",
+     "common": "Striped Garden Slug",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/780435938/medium.jpg",
+      "attribution": "(c) giatkinson, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2027-01-01",
+       "place": "El Colegio Rd, Goleta, CA, US",
+       "lat": 34.4178461697,
+       "lng": -119.8624461106,
+       "url": "https://www.inaturalist.org/observations/423104922",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2027-01-01",
+     "first_flagged": "2027-01-02"
+    },
+    {
      "taxon_id": 1655013,
      "sci": "Breviturma paucigranulata",
      "common": "Spiny Brittle Star",
@@ -3255,7 +3318,7 @@
    "id": "land",
    "label": "Land animals",
    "emoji": "🦎",
-   "recent_species_total": 56,
+   "recent_species_total": 54,
    "items": [
     {
      "taxon_id": 1284023,
@@ -3521,11 +3584,10 @@
        "lat": 34.398190895,
        "lng": -119.5162574069,
        "url": "https://www.inaturalist.org/observations/422892509",
-       "quality": "needs_id",
+       "quality": "research",
        "obscured": false
       }
      ],
-     "unconfirmed": true,
      "latest": "2026-12-29",
      "first_flagged": "2026-12-07"
     },
